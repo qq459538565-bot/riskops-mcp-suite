@@ -63,16 +63,14 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
       <a class="cta" href="https://apify.com/durative_hairstreak" target="_blank" rel="noopener">Apify MCP Suite &rarr;</a>
     </nav>
   </header>
-    <div class="card" style="border-color:#0284c7;background:linear-gradient(135deg,#0e1b33,#0e1628);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"><div><strong style="color:#38bdf8;">NEW 2026 Expansion:</strong> We just audited <strong>1,200 Active Y Combinator Startups</strong> (39.3% DMARC gaps · 67.2% no Trust Center).</div><div style="display:flex;gap:8px;flex-wrap:wrap;"><a class="cta" href="./yc-1000.html">Browse 1,000 YC Directory &rarr;</a><a class="cta-sec" href="../reports/yc-2026-security-benchmark.html">2026 YC Report + Free CSV</a></div></div>
-
     <section class="card">
       <h1 style="margin:0 0 8px;font-size:clamp(24px,3.6vw,34px);">2026 Top 112 SaaS &amp; AI Vendor Security Benchmark</h1>
       <p style="margin:0;color:var(--muted);font-size:14.5px;">Live Cloudflare DNS-over-HTTPS audit of <strong>112 leading B2B SaaS, AI, Cloud &amp; Fintech companies</strong>. Click any vendor for raw DNS evidence and an instant <strong>White-Label MSP/TPRM PDF Audit Report</strong>.</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 4px;"><a class="cta-sec" href="./vanta-customers.html">Vanta Verified List (29)</a><a class="cta-sec" href="./safebase-drata-customers.html">SafeBase &amp; Drata List (22)</a><a class="cta-sec" href="./dmarc-security-gaps.html">Open Security Gaps (65)</a></div><div class="grid">
+      <div class="grid">
         <div class="metric"><div class="label">Vendors Audited Live</div><div class="val">112</div></div>
         <div class="metric"><div class="label">Avg Security Score</div><div class="val">81/100</div></div>
         <div class="metric"><div class="label">DMARC p=reject Rate</div><div class="val">66% (74/112)</div></div>
-        <div class="metric"><div class="label">Public Trust Subdomain</div><div class="val">70/112 (Vanta: 29 路 SafeBase/Drata: 22)</div></div>
+        <div class="metric"><div class="label">Public Trust Subdomain</div><div class="val">69/112 (Vanta: 28 路 SafeBase/Drata: 22)</div></div>
       </div>
     </section>
 
@@ -477,11 +475,11 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
         <td>Google Workspace</td>
         <td><a class="link" href="../vendor/browserbase-com.html">Full Report &amp; PDF &rarr;</a></td>
       </tr>
-<tr data-cat="Security &amp; GRC" data-grc="Drata" data-grade="A" data-q="clerk clerk.com drata security &amp; grc">
+<tr data-cat="Security &amp; GRC" data-grc="SafeBase (Drata)" data-grade="A" data-q="clerk clerk.com safebase (drata) security &amp; grc">
         <td><a class="link" href="../vendor/clerk-com.html"><strong>Clerk</strong></a><div style="font-size:11.5px;color:var(--muted);">clerk.com</div></td>
         <td>Security &amp; GRC</td>
         <td><span class="pill GREEN">A 路 85</span></td>
-        <td>Drata</td>
+        <td>SafeBase (Drata)</td>
         <td><code>REJECT</code></td>
         <td>Google Workspace</td>
         <td><a class="link" href="../vendor/clerk-com.html">Full Report &amp; PDF &rarr;</a></td>
@@ -728,15 +726,6 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
         <td><code>REJECT</code></td>
         <td>Google Workspace</td>
         <td><a class="link" href="../vendor/slack-com.html">Full Report &amp; PDF &rarr;</a></td>
-      </tr>
-<tr data-cat="AI &amp; LLM" data-grc="Vanta" data-grade="B" data-q="cohere cohere.com vanta ai &amp; llm">
-        <td><a class="link" href="../vendor/cohere-com.html"><strong>Cohere</strong></a><div style="font-size:11.5px;color:var(--muted);">cohere.com</div></td>
-        <td>AI &amp; LLM</td>
-        <td><span class="pill AMBER">B 路 77</span></td>
-        <td>Vanta</td>
-        <td><code>QUARANTINE</code></td>
-        <td>Google Workspace</td>
-        <td><a class="link" href="../vendor/cohere-com.html">Full Report &amp; PDF &rarr;</a></td>
       </tr>
 <tr data-cat="AI &amp; LLM" data-grc="Vanta" data-grade="B" data-q="cursor cursor.com vanta ai &amp; llm">
         <td><a class="link" href="../vendor/cursor-com.html"><strong>Cursor</strong></a><div style="font-size:11.5px;color:var(--muted);">cursor.com</div></td>
@@ -1053,6 +1042,15 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
         <td>Google Workspace</td>
         <td><a class="link" href="../vendor/airbyte-com.html">Full Report &amp; PDF &rarr;</a></td>
       </tr>
+<tr data-cat="AI &amp; LLM" data-grc="None Detected via DNS" data-grade="C" data-q="cohere cohere.com none detected via dns ai &amp; llm">
+        <td><a class="link" href="../vendor/cohere-com.html"><strong>Cohere</strong></a><div style="font-size:11.5px;color:var(--muted);">cohere.com</div></td>
+        <td>AI &amp; LLM</td>
+        <td><span class="pill AMBER">C 路 57</span></td>
+        <td>None Detected via DNS</td>
+        <td><code>QUARANTINE</code></td>
+        <td>Google Workspace</td>
+        <td><a class="link" href="../vendor/cohere-com.html">Full Report &amp; PDF &rarr;</a></td>
+      </tr>
 <tr data-cat="Cloud &amp; DevOps" data-grc="None Detected via DNS" data-grade="C" data-q="elastic elastic.co none detected via dns cloud &amp; devops">
         <td><a class="link" href="../vendor/elastic-co.html"><strong>Elastic</strong></a><div style="font-size:11.5px;color:var(--muted);">elastic.co</div></td>
         <td>Cloud &amp; DevOps</td>
@@ -1129,6 +1127,5 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
       });
     }
   </script>
-  <script src="../assets/monetization-config.js" defer></script>
 </body>
 </html>

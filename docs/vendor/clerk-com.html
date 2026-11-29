@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Clerk (clerk.com) Security Audit: Trust Center, Vanta/SafeBase &amp; DMARC Score (2026)</title>
-  <meta name="description" content="Live DNS-over-HTTPS security audit of Clerk (clerk.com): Grade A (85/100), Trust Center GRC (Drata), DMARC (REJECT), SPF, CAA &amp; Google Workspace MX stack." />
+  <meta name="description" content="Live DNS-over-HTTPS security audit of Clerk (clerk.com): Grade A (85/100), Trust Center GRC (SafeBase (Drata)), DMARC (REJECT), SPF, CAA &amp; Google Workspace MX stack." />
   <link rel="canonical" href="https://qq459538565-bot.github.io/riskops-mcp-suite/vendor/clerk-com.html" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Clerk (clerk.com) have a public Trust Center (Vanta, SafeBase, or Drata)?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public DNS CNAME verification detected trust.clerk.com pointing to trust.cname.drata.com., identified as Drata."}},{"@type":"Question","name":"What is Clerk's DMARC email spoofing policy and email provider?","acceptedAnswer":{"@type":"Answer","text":"clerk.com enforces DMARC policy \"reject\" with SPF present and routes email through Google Workspace."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Clerk (clerk.com) have a public Trust Center (Vanta, SafeBase, or Drata)?","acceptedAnswer":{"@type":"Answer","text":"Yes. Public DNS CNAME verification detected trust.clerk.com pointing to clerk.portals.safebase.io., identified as SafeBase (Drata)."}},{"@type":"Question","name":"What is Clerk's DMARC email spoofing policy and email provider?","acceptedAnswer":{"@type":"Answer","text":"clerk.com enforces DMARC policy \"reject\" with SPF present and routes email through Google Workspace."}}]}</script>
   <style>
 :root{--bg:#070b14;--panel:#0e1628;--panel2:#131f38;--border:#1f2e4d;--text:#e6edf7;--muted:#93a4c3;--accent:#38bdf8;--green:#10b981;--amber:#f59e0b;--red:#ef4444;}
 *{box-sizing:border-box;}
@@ -67,7 +67,7 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
 
     <div class="print-banner">
       <div id="printAgencyName" style="font-size:20px;font-weight:800;">External Vendor Security Posture Audit Report</div>
-      <div style="font-size:12px;color:#475569;">Prepared for TPRM / QBR Review 路 Audited 2026-11-24 via Public DNS-over-HTTPS</div>
+      <div style="font-size:12px;color:#475569;">Prepared for TPRM / QBR Review 路 Audited 2026-11-29 via Public DNS-over-HTTPS</div>
     </div>
 
     <div class="no-print" style="font-size:12.5px;color:var(--muted);margin-bottom:10px;">
@@ -78,13 +78,13 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
       <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:14px;flex-wrap:wrap;">
         <div>
           <h1 style="margin:0 0 6px;font-size:clamp(22px,3.2vw,32px);">Clerk (<code>clerk.com</code>) Security Posture Audit</h1>
-          <p style="margin:0;color:var(--muted);font-size:14px;">Deterministic public DNS-over-HTTPS audit of Trust Center GRC platform, DMARC/SPF anti-spoofing, CAA certificate controls &amp; MX email infrastructure. Last audited: <strong>2026-11-24</strong>.</p>
+          <p style="margin:0;color:var(--muted);font-size:14px;">Deterministic public DNS-over-HTTPS audit of Trust Center GRC platform, DMARC/SPF anti-spoofing, CAA certificate controls &amp; MX email infrastructure. Last audited: <strong>2026-11-29</strong>.</p>
         </div>
         <span class="pill GREEN" style="font-size:15px;padding:6px 14px;">GREEN 路 Grade A (85/100)</span>
       </div>
 
       <div class="grid">
-        <div class="metric"><div class="label">Trust Center / GRC Platform</div><div class="val">Drata</div><div style="font-size:11.5px;color:var(--muted);margin-top:4px;">trust.clerk.com &rarr; trust.cname.drata.com.</div></div>
+        <div class="metric"><div class="label">Trust Center / GRC Platform</div><div class="val">SafeBase (Drata)</div><div style="font-size:11.5px;color:var(--muted);margin-top:4px;">trust.clerk.com &rarr; clerk.portals.safebase.io.</div></div>
         <div class="metric"><div class="label">DMARC Anti-Spoofing</div><div class="val">REJECT</div><div style="font-size:11.5px;color:var(--muted);margin-top:4px;">SPF: Present (~all)</div></div>
         <div class="metric"><div class="label">Enterprise Email Stack</div><div class="val">Google Workspace</div><div style="font-size:11.5px;color:var(--muted);margin-top:4px;">5 public MX record(s)</div></div>
         <div class="metric"><div class="label">Certificate Authority Lock (CAA)</div><div class="val">Not Set</div><div style="font-size:11.5px;color:var(--muted);margin-top:4px;">DNS CAA Policy Check</div></div>
@@ -103,7 +103,7 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
       <table>
         <thead><tr><th>Security Control</th><th>Observed Public Record</th><th>Status</th></tr></thead>
         <tbody>
-          <tr><td><strong>Trust Portal CNAME</strong></td><td><code>trust.cname.drata.com.</code></td><td><span class="pill GREEN">DETECTED</span></td></tr>
+          <tr><td><strong>Trust Portal CNAME</strong></td><td><code>clerk.portals.safebase.io.</code></td><td><span class="pill GREEN">DETECTED</span></td></tr>
           <tr><td><strong>DMARC Record</strong></td><td><code>v=DMARC1; p=reject; pct=100; rua=mailto:systems+rua-dmarc@clerk.com; ruf=mailto:systems+ruf-dmarc@clerk.com; fo=1; ri=3600;</code></td><td><span class="pill GREEN">REJECT</span></td></tr>
           <tr><td><strong>SPF Record</strong></td><td><code>v=spf1 include:_spf.google.com ~all</code></td><td><span class="pill AMBER">PRESENT</span></td></tr>
           <tr><td><strong>CAA DNS Policy</strong></td><td><code>No CAA records found</code></td><td><span class="pill AMBER">MISSING</span></td></tr>
@@ -133,7 +133,7 @@ footer{margin-top:32px;border-top:1px solid var(--border);padding-top:16px;color
     </section>
 
     <footer>
-      <span>RiskOps MCP Lab 路 Public DNS-over-HTTPS Benchmark (2026-11-24)</span>
+      <span>RiskOps MCP Lab 路 Public DNS-over-HTTPS Benchmark (2026-11-29)</span>
       <span>Informational public DNS posture check only 鈥?not an official SOC 2 attestation or security guarantee.</span>
     </footer>
   </div>
