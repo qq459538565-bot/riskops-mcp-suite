@@ -1,0 +1,1244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BoothMapPack — Interactive 144-Booth Regional Expo Floor Plan Demo</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --surface: #ffffff;
+      --subtle: #eef2f6;
+      --ink: #0f172a;
+      --ink-2: #475569;
+      --muted: #64748b;
+      --border: #dce3ec;
+      --border-strong: #cbd5e1;
+      --avail: #059669;
+      --avail-bg: #d1fae5;
+      --res: #d97706;
+      --res-bg: #fef3c7;
+      --sold: #2563eb;
+      --sold-bg: #dbeafe;
+      --spon: #1e293b;
+      --spon-accent: #ca8a04;
+      --spon-bg: #fef9c3;
+      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.45;
+      min-height: 100vh;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-logo {
+      width: 30px;
+      height: 30px;
+      border-radius: 7px;
+      background: var(--ink);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .event-title {
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.015em;
+    }
+    .event-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .cap-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 9999px;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .topbar-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 12px;
+      border-radius: 7px;
+      cursor: pointer;
+      transition: background 0.12s ease, border-color 0.12s ease;
+    }
+    .btn:hover { background: var(--subtle); }
+    .btn-primary {
+      background: var(--sold);
+      border-color: var(--sold);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: #1d4ed8; }
+    .btn-dark {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+    .btn-dark:hover { background: #1e293b; }
+
+    /* KPI Strip */
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      padding: 12px 20px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .kpi-val {
+      font-size: 20px;
+      font-weight: 700;
+      margin-top: 2px;
+      color: var(--ink);
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+    .filter-left {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .search-input, .zone-select {
+      height: 36px;
+      padding: 0 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--surface);
+    }
+    .search-input { min-width: 240px; }
+
+    .status-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .pill {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-family: var(--font-sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 9999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .pill.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #ffffff;
+    }
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 9999px;
+      display: inline-block;
+    }
+
+    /* Main Map + Inspector Layout */
+    .main-grid {
+      display: grid;
+      grid-template-columns: 1fr 350px;
+      min-height: calc(100vh - 196px);
+    }
+
+    .map-stage {
+      position: relative;
+      overflow: hidden;
+      background: #e9eef5;
+      display: flex;
+      flex-direction: column;
+    }
+    .map-toolbar {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      z-index: 15;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 5px 8px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+    .zoom-readout {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      min-width: 44px;
+      text-align: center;
+      color: var(--ink-2);
+    }
+    .map-legend {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      z-index: 15;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-2);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    }
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .svg-viewport {
+      flex: 1;
+      width: 100%;
+      height: 100%;
+      min-height: 540px;
+      cursor: grab;
+      touch-action: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .svg-viewport.dragging { cursor: grabbing; }
+    .svg-viewport svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .booth-group { cursor: pointer; }
+    .booth-group:hover .booth-rect { stroke-width: 2.2; filter: brightness(0.95); }
+    .booth-group.selected .booth-rect {
+      stroke: #e11d48 !important;
+      stroke-width: 3 !important;
+    }
+    .booth-group.dimmed { opacity: 0.16; }
+
+    /* Right Booth Inspector */
+    .inspector {
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      overflow-y: auto;
+    }
+    .insp-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .insp-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .booth-badge {
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .status-chip {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 9999px;
+    }
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-key { color: var(--muted); }
+    .detail-val { font-weight: 600; color: var(--ink); text-align: right; }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 10px;
+    }
+    .form-field label {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .form-field input, .form-field select, .drawer-textarea {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    .match-list {
+      max-height: 220px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .match-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 7px 9px;
+      border-radius: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      font-size: 12px;
+    }
+    .match-row:hover { border-color: var(--sold); }
+
+    /* CSV / JSON Drawer Overlay */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      z-index: 80;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .drawer-backdrop.hidden { display: none; }
+    .drawer-panel {
+      width: min(520px, 100vw);
+      height: 100%;
+      background: var(--surface);
+      border-left: 1px solid var(--border);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow-y: auto;
+      box-shadow: -16px 0 40px rgba(15, 23, 42, 0.2);
+    }
+    .drawer-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 12px;
+    }
+    .drawer-textarea {
+      min-height: 180px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      resize: vertical;
+    }
+    .drawer-status {
+      padding: 9px 11px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      background: var(--subtle);
+      color: var(--ink-2);
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--ink);
+      color: #ffffff;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      z-index: 120;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.16s ease, transform 0.16s ease;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 1024px) {
+      .kpi-strip { grid-template-columns: repeat(3, 1fr); }
+      .main-grid { grid-template-columns: 1fr; }
+      .inspector { border-left: none; border-top: 1px solid var(--border); }
+      .svg-viewport { min-height: 420px; }
+    }
+    @media (max-width: 600px) {
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .search-input { min-width: 100%; width: 100%; }
+      .map-legend { position: static; margin: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand-group">
+      <div class="brand-logo">BM</div>
+      <div>
+        <div class="event-title">Pacific Northwest Regional Home &amp; Outdoor Expo 2027</div>
+        <div class="event-sub">BoothMapPack Interactive Floor Plan · Zero Monthly SaaS · $49/event One-Time Credit Pack</div>
+      </div>
+      <span class="cap-pill" id="boothCapBadge">144 Booths · Above 100-Booth Free-Tier Cap</span>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="btn btn-dark" id="openImportDrawer">CSV / JSON Sync Drawer</button>
+      <button type="button" class="btn" id="quickExportCsv">Export CSV</button>
+      <button type="button" class="btn btn-primary" id="quickSampleBatch">Demo 5-Booth Bulk Update</button>
+    </div>
+  </header>
+
+  <section class="kpi-strip" id="kpiStrip" aria-label="Floor Plan Occupancy Metrics"></section>
+
+  <section class="filter-bar" aria-label="Search and Filters">
+    <div class="filter-left">
+      <input type="search" id="searchInput" class="search-input" placeholder="Search booth #, exhibitor, or category..." aria-label="Search booths" />
+      <select id="zoneFilter" class="zone-select" aria-label="Filter by zone">
+        <option value="ALL">All Zones (144)</option>
+        <option value="Main Hall">Main Hall (108)</option>
+        <option value="Sponsor Pavilion">Sponsor Pavilion (16)</option>
+        <option value="Food & Beverage Corner">Food &amp; Beverage Corner (20)</option>
+      </select>
+    </div>
+    <div class="status-pills" id="statusPills" role="group" aria-label="Filter by booth status"></div>
+  </section>
+
+  <main class="main-grid">
+    <section class="map-stage" aria-label="Interactive SVG Expo Hall">
+      <div class="map-toolbar">
+        <button type="button" class="btn" id="btnZoomOut" aria-label="Zoom out">-</button>
+        <span class="zoom-readout" id="zoomReadout">100%</span>
+        <button type="button" class="btn" id="btnZoomIn" aria-label="Zoom in">+</button>
+        <button type="button" class="btn" id="btnResetView">Reset View</button>
+      </div>
+
+      <div class="svg-viewport" id="svgViewport"></div>
+
+      <div class="map-legend">
+        <span class="legend-item"><span class="dot" style="background: #059669;"></span>Available</span>
+        <span class="legend-item"><span class="dot" style="background: #d97706;"></span>Reserved</span>
+        <span class="legend-item"><span class="dot" style="background: #2563eb;"></span>Sold</span>
+        <span class="legend-item"><span class="dot" style="background: #1e293b; outline: 2px solid #ca8a04;"></span>Sponsor</span>
+        <span class="legend-item" style="color: #64748b;">Tip: Drag map to pan · Scroll or +/- to zoom · Click any booth</span>
+      </div>
+    </section>
+
+    <aside class="inspector" aria-label="Selected Booth Details">
+      <div class="insp-card" id="boothDetailCard"></div>
+
+      <div class="insp-card">
+        <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #64748b; margin-bottom: 10px;">
+          Quick Organizer Update (Zero Backend)
+        </div>
+        <div class="form-field">
+          <label for="editStatus">Booth Status</label>
+          <select id="editStatus">
+            <option value="Available">Available</option>
+            <option value="Reserved">Reserved</option>
+            <option value="Sold">Sold</option>
+            <option value="Sponsor">Sponsor</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="editExhibitor">Exhibitor Company</label>
+          <input id="editExhibitor" type="text" placeholder="Leave blank if Available" />
+        </div>
+        <div class="form-field">
+          <label for="editCategory">Category</label>
+          <input id="editCategory" type="text" placeholder="e.g., Solar & Energy" />
+        </div>
+        <button type="button" class="btn btn-primary" id="saveBoothBtn" style="width: 100%;">Update Booth on Map</button>
+      </div>
+
+      <div class="insp-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+          <span style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: #64748b;">Matching Booths</span>
+          <span id="matchCount" style="font-family: var(--font-mono); font-size: 12px; color: #475569;">144</span>
+        </div>
+        <div class="match-list" id="matchList"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- CSV / JSON Status Import/Export Drawer -->
+  <div class="drawer-backdrop hidden" id="syncDrawer" role="dialog" aria-modal="true" aria-label="CSV and JSON Booth Sync Drawer">
+    <div class="drawer-panel">
+      <div class="drawer-head">
+        <div>
+          <div style="font-weight: 700; font-size: 16px;">CSV / JSON Status Import &amp; Export</div>
+          <div style="font-size: 12px; color: #64748b;">Update 144 booths in 10 seconds with zero SaaS login or database.</div>
+        </div>
+        <button type="button" class="btn" id="closeImportDrawer">Close</button>
+      </div>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+        <button type="button" class="btn btn-primary" id="drawerExportCsv">Download Full CSV</button>
+        <button type="button" class="btn" id="drawerExportJson">Download Full JSON</button>
+        <button type="button" class="btn" id="drawerLoadSample">Load 5-Row Sample CSV</button>
+      </div>
+
+      <div class="form-field" style="margin-bottom: 0;">
+        <label for="fileUploadInput">Upload CSV or JSON File</label>
+        <input type="file" id="fileUploadInput" accept=".csv,.json,text/csv,application/json" />
+      </div>
+
+      <div class="form-field" style="margin-bottom: 0;">
+        <label for="syncTextArea">Or Paste CSV (id,status,exhibitor,category,price) / JSON Array</label>
+        <textarea id="syncTextArea" class="drawer-textarea" placeholder="id,status,exhibitor,category,price&#10;104,Sold,Cascade Roofing Co,Roofing &amp; Exterior,950&#10;105,Reserved,Rainier Solar Labs,Solar &amp; Energy,950"></textarea>
+      </div>
+
+      <button type="button" class="btn btn-dark" id="applyImportBtn">Apply Bulk Status Update to Map</button>
+      <div class="drawer-status" id="drawerStatus">Ready. Export your current spreadsheet, edit booth statuses in Excel/Google Sheets, and drop it back here.</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const SVG_NS = 'http://www.w3.org/2000/svg';
+      const STATUS_STYLES = {
+        Available: { fill: '#ecfdf5', stroke: '#059669', text: '#065f46', chipBg: '#d1fae5', chipInk: '#065f46' },
+        Reserved:  { fill: '#fffbeb', stroke: '#d97706', text: '#92400e', chipBg: '#fef3c7', chipInk: '#92400e' },
+        Sold:      { fill: '#eff6ff', stroke: '#2563eb', text: '#1e40af', chipBg: '#dbeafe', chipInk: '#1e40af' },
+        Sponsor:   { fill: '#1e293b', stroke: '#ca8a04', text: '#fef08a', chipBg: '#fef9c3', chipInk: '#854d0e' }
+      };
+
+      const CATEGORIES = [
+        'Home Remodeling', 'Solar & Energy', 'Kitchen & Bath', 'Landscaping & Outdoor',
+        'Windows & Doors', 'Roofing & Exterior', 'Smart Home & HVAC', 'Marine & RV Gear',
+        'Flooring & Cabinetry', 'Local Artisan & Craft'
+      ];
+
+      const FOOD_CATEGORIES = [
+        'Craft Coffee & Roasters', 'Artisan Bakery', 'Local Wine & Cider', 'Gourmet Pantry', 'BBQ & Catering'
+      ];
+
+      const EXHIBITOR_NAMES = [
+        'Evergreen Solar Systems', 'Cascade Window Works', 'Puget Sound Bath & Tile', 'Olympic Roof Craft',
+        'Northstar Patio & Deck', 'Rainier Smart HVAC', 'Willamette Kitchens', 'Columbia Marine Supply',
+        'Cedar Ridge Flooring', 'Summit Landscape Group', 'Harborview Cabinetry', 'Pacific Sunrooms',
+        'Timberline Custom Doors', 'Bayside Water Filtration', 'Soundview Insulation', 'Emerald City Closets',
+        'Northwest Gutter Guard', 'Foothills Stone & Pavers', 'Alder Creek Furniture', 'Skagit Shed & Garage',
+        'Metro EV Chargers', 'Blue Heron Concrete', 'Sound Outdoor Lighting', 'Vashon Garden Studio'
+      ];
+
+      const SPONSOR_NAMES = [
+        'Cascadia Credit Union', 'Pacific Northwest Energy Co', 'Apex Custom Builders', 'Emerald Home Realty',
+        'Northwest Marine Group', 'Summit RV Superstore', 'Sound Kitchen Design', 'Rainier Window Corp',
+        'Puget Roofing & Solar', 'Regional Home Mortgage', 'Coastline Outdoor Living', 'Metro Fiber Internet'
+      ];
+
+      const FOOD_NAMES = [
+        'Roast & Cedar Coffee', 'Harbor Sourdough Bakehouse', 'Willamette Valley Cider', 'Cascade Honey & Jams',
+        'Soundside Smoke BBQ', 'Pacific Olive Oils', 'Olympic Berry Pies', 'Artisan Spice Collective',
+        'Rainier Gelato Cart', 'Northwest Pretzel Co', 'Salish Sea Chocolates', 'Valley Craft Sodas'
+      ];
+
+      function generate144Booths() {
+        const booths = [];
+
+        // Zone A: Main Hall — 108 standard 10x10 booths (6 twin rows of 18 booths = 108, IDs 101..208)
+        let num = 101;
+        for (let block = 0; block < 3; block++) {
+          const baseY = 105 + block * 138;
+          for (let subRow = 0; subRow < 2; subRow++) {
+            const y = baseY + subRow * 46;
+            for (let col = 0; col < 18; col++) {
+              const aisleGap = Math.floor(col / 6) * 24;
+              const x = 44 + col * 42 + aisleGap;
+              const idx = num - 101;
+              const isCorner = col % 6 === 0 || col % 6 === 5;
+              const mod = (idx * 7 + block * 3) % 10;
+              const status = mod < 5 ? 'Sold' : mod < 7 ? 'Reserved' : 'Available';
+              const price = isCorner ? 1100 : 950;
+              booths.push({
+                id: String(num),
+                zone: 'Main Hall',
+                size: '10x10',
+                corner: isCorner,
+                price: price,
+                status: status,
+                exhibitor: status === 'Available' ? '' : EXHIBITOR_NAMES[idx % EXHIBITOR_NAMES.length] + (idx >= 24 ? ' #' + (Math.floor(idx / 24) + 1) : ''),
+                category: status === 'Available' ? 'Open Inline / Corner' : CATEGORIES[idx % CATEGORIES.length],
+                x: x,
+                y: y,
+                w: 38,
+                h: 40
+              });
+              num += 1;
+            }
+          }
+        }
+
+        // Zone B: Sponsor Pavilion — 16 premium 10x20 & 20x20 island booths (S01..S16)
+        for (let i = 0; i < 16; i++) {
+          const row = Math.floor(i / 8);
+          const col = i % 8;
+          const isIsland = i < 4;
+          const x = 44 + col * 102;
+          const y = 550 + row * 72;
+          const status = i < 11 ? 'Sponsor' : i < 13 ? 'Reserved' : 'Available';
+          booths.push({
+            id: 'S' + String(i + 1).padStart(2, '0'),
+            zone: 'Sponsor Pavilion',
+            size: isIsland ? '20x20' : '10x20',
+            corner: true,
+            price: isIsland ? 3400 : 2100,
+            status: status,
+            exhibitor: status === 'Available' ? '' : SPONSOR_NAMES[i % SPONSOR_NAMES.length],
+            category: status === 'Available' ? 'Premium Sponsor Island' : 'Title / Gold Sponsor',
+            x: x,
+            y: y,
+            w: 90,
+            h: 56
+          });
+        }
+
+        // Zone C: Food & Beverage Corner — 20 booths (F01..F20) along the East Pavilion
+        for (let i = 0; i < 20; i++) {
+          const col = i % 2;
+          const row = Math.floor(i / 2);
+          const x = 906 + col * 116;
+          const y = 112 + row * 56;
+          const isLarge = row < 3;
+          const status = i % 5 === 0 ? 'Available' : i % 4 === 0 ? 'Reserved' : 'Sold';
+          booths.push({
+            id: 'F' + String(i + 1).padStart(2, '0'),
+            zone: 'Food & Beverage Corner',
+            size: isLarge ? '10x15' : '10x10',
+            corner: col === 0,
+            price: isLarge ? 1250 : 850,
+            status: status,
+            exhibitor: status === 'Available' ? '' : FOOD_NAMES[i % FOOD_NAMES.length],
+            category: status === 'Available' ? 'Food & Sampling Space' : FOOD_CATEGORIES[i % FOOD_CATEGORIES.length],
+            x: x,
+            y: y,
+            w: 98,
+            h: 44
+          });
+        }
+
+        return booths;
+      }
+
+      function parseCsvRows(rawText) {
+        const lines = String(rawText || '').split(/\r?\n/).map(function (l) { return l.trim(); }).filter(Boolean);
+        if (lines.length === 0) return [];
+        const headers = lines[0].split(',').map(function (h) { return h.trim().toLowerCase().replace(/^"|"$/g, ''); });
+        const hasHeader = headers.includes('id') || headers.includes('booth');
+        const startIdx = hasHeader ? 1 : 0;
+        const rows = [];
+        for (let i = startIdx; i < lines.length; i++) {
+          const cols = lines[i].split(',').map(function (c) { return c.trim().replace(/^"|"$/g, ''); });
+          if (!cols[0]) continue;
+          rows.push({
+            id: cols[0],
+            status: cols[1] || '',
+            exhibitor: cols[2] !== undefined ? cols[2] : '',
+            category: cols[3] !== undefined ? cols[3] : '',
+            price: cols[4] ? Number(cols[4]) : NaN
+          });
+        }
+        return rows;
+      }
+
+      function serializeBoothsToCsv(booths) {
+        const header = 'id,zone,size,status,price,exhibitor,category';
+        const esc = function (v) {
+          const s = String(v === undefined || v === null ? '' : v);
+          return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+        };
+        const lines = booths.map(function (b) {
+          return [b.id, b.zone, b.size, b.status, b.price, b.exhibitor, b.category].map(esc).join(',');
+        });
+        return header + '\n' + lines.join('\n') + '\n';
+      }
+
+      function applyBulkUpdates(booths, rawInput) {
+        const trimmed = String(rawInput || '').trim();
+        if (!trimmed) return { updated: 0, error: 'Input is empty.' };
+        let records = [];
+        if (trimmed.startsWith('[') || trimmed.startsWith('{')) {
+          try {
+            const parsed = JSON.parse(trimmed);
+            records = Array.isArray(parsed) ? parsed : [parsed];
+          } catch (e) {
+            return { updated: 0, error: 'Invalid JSON: ' + e.message };
+          }
+        } else {
+          records = parseCsvRows(trimmed);
+        }
+
+        const byId = new Map(booths.map(function (b) { return [b.id.toUpperCase(), b]; }));
+        const validStatuses = new Set(['Available', 'Reserved', 'Sold', 'Sponsor']);
+        let updated = 0;
+
+        for (const rec of records) {
+          const idKey = String(rec.id || rec.booth || '').trim().toUpperCase();
+          const target = byId.get(idKey);
+          if (!target) continue;
+          if (rec.status) {
+            const norm = String(rec.status).trim();
+            const matched = Array.from(validStatuses).find(function (s) { return s.toLowerCase() === norm.toLowerCase(); });
+            if (matched) target.status = matched;
+          }
+          if (rec.exhibitor !== undefined) target.exhibitor = String(rec.exhibitor).trim();
+          if (rec.category !== undefined && String(rec.category).trim()) target.category = String(rec.category).trim();
+          if (Number.isFinite(Number(rec.price)) && Number(rec.price) > 0) target.price = Number(rec.price);
+          if (target.status === 'Available') target.exhibitor = '';
+          updated += 1;
+        }
+        return { updated: updated, error: null };
+      }
+
+      // Expose deterministic verification hooks cleanly when running in browser or test harness
+      if (typeof window !== 'undefined') {
+        window.__BOOTHMAP_ENGINE__ = {
+          generate144Booths: generate144Booths,
+          parseCsvRows: parseCsvRows,
+          serializeBoothsToCsv: serializeBoothsToCsv,
+          applyBulkUpdates: applyBulkUpdates
+        };
+      }
+
+      if (typeof document === 'undefined') return;
+
+      function el(tag, props, children) {
+        const node = document.createElement(tag);
+        if (props) {
+          for (const [k, v] of Object.entries(props)) {
+            if (k === 'style' && v && typeof v === 'object') Object.assign(node.style, v);
+            else if (k === 'className') node.className = v;
+            else if (k === 'text') node.textContent = String(v);
+            else if (k.startsWith('on') && typeof v === 'function') node.addEventListener(k.slice(2).toLowerCase(), v);
+            else if (v !== undefined && v !== null) node.setAttribute(k, String(v));
+          }
+        }
+        if (children) {
+          const arr = Array.isArray(children) ? children : [children];
+          for (const c of arr) {
+            if (c === null || c === undefined || c === false) continue;
+            node.appendChild(typeof c === 'string' || typeof c === 'number' ? document.createTextNode(String(c)) : c);
+          }
+        }
+        return node;
+      }
+
+      function svgEl(tag, attrs, text) {
+        const node = document.createElementNS(SVG_NS, tag);
+        if (attrs) {
+          for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, String(v));
+        }
+        if (text !== undefined) node.textContent = String(text);
+        return node;
+      }
+
+      function clearNode(node) {
+        while (node.firstChild) node.removeChild(node.firstChild);
+      }
+
+      function showToast(msg) {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(showToast._timer);
+        showToast._timer = setTimeout(function () { t.classList.remove('show'); }, 2200);
+      }
+
+      function downloadBlob(filename, content, mime) {
+        const blob = new Blob([content], { type: mime });
+        const url = URL.createObjectURL(blob);
+        const a = el('a', { href: url, download: filename });
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      }
+
+      const state = {
+        booths: generate144Booths(),
+        selectedId: '101',
+        query: '',
+        zone: 'ALL',
+        status: 'ALL',
+        zoom: 1,
+        panX: 0,
+        panY: 0,
+        dragging: false,
+        dragStartX: 0,
+        dragStartY: 0
+      };
+
+      function matchesFilters(b) {
+        if (state.zone !== 'ALL' && b.zone !== state.zone) return false;
+        if (state.status !== 'ALL' && b.status !== state.status) return false;
+        if (state.query) {
+          const q = state.query.toLowerCase();
+          const hay = (b.id + ' ' + b.zone + ' ' + b.exhibitor + ' ' + b.category + ' ' + b.size + ' ' + b.status).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      }
+
+      function renderKpis() {
+        const strip = document.getElementById('kpiStrip');
+        clearNode(strip);
+        const counts = { Available: 0, Reserved: 0, Sold: 0, Sponsor: 0 };
+        let revenue = 0;
+        for (const b of state.booths) {
+          counts[b.status] = (counts[b.status] || 0) + 1;
+          if (b.status === 'Sold' || b.status === 'Sponsor') revenue += b.price;
+        }
+        const items = [
+          ['Total Booths', String(state.booths.length), '#0f172a'],
+          ['Sold', String(counts.Sold), '#2563eb'],
+          ['Sponsor', String(counts.Sponsor), '#854d0e'],
+          ['Reserved', String(counts.Reserved), '#d97706'],
+          ['Available', String(counts.Available), '#059669'],
+          ['Confirmed Revenue', '$' + revenue.toLocaleString('en-US'), '#0f172a']
+        ];
+        items.forEach(function (item) {
+          strip.appendChild(el('div', { className: 'kpi-card' }, [
+            el('div', { className: 'kpi-label', text: item[0] }),
+            el('div', { className: 'kpi-val', text: item[1], style: { color: item[2] } })
+          ]));
+        });
+      }
+
+      function renderStatusPills() {
+        const box = document.getElementById('statusPills');
+        clearNode(box);
+        const options = [
+          ['ALL', 'All', null],
+          ['Available', 'Available', '#059669'],
+          ['Reserved', 'Reserved', '#d97706'],
+          ['Sold', 'Sold', '#2563eb'],
+          ['Sponsor', 'Sponsor', '#ca8a04']
+        ];
+        options.forEach(function (opt) {
+          const btn = el('button', {
+            type: 'button',
+            className: 'pill' + (state.status === opt[0] ? ' active' : ''),
+            onClick: function () {
+              state.status = opt[0];
+              renderStatusPills();
+              renderSvgMap();
+              renderMatchList();
+            }
+          }, [
+            opt[2] ? el('span', { className: 'dot', style: { background: opt[2] } }) : null,
+            opt[1]
+          ]);
+          box.appendChild(btn);
+        });
+      }
+
+      function renderSvgMap() {
+        const viewport = document.getElementById('svgViewport');
+        clearNode(viewport);
+
+        const baseW = 1160;
+        const baseH = 740;
+        const vbW = baseW / state.zoom;
+        const vbH = baseH / state.zoom;
+        const vbX = (baseW - vbW) / 2 - state.panX;
+        const vbY = (baseH - vbH) / 2 - state.panY;
+
+        const svg = svgEl('svg', {
+          viewBox: [vbX.toFixed(1), vbY.toFixed(1), vbW.toFixed(1), vbH.toFixed(1)].join(' '),
+          role: 'img',
+          'aria-label': 'Interactive 144-Booth Regional Expo Floor Plan'
+        });
+
+        // Architectural Hall Shell
+        svg.appendChild(svgEl('rect', { x: 18, y: 18, width: 1124, height: 704, rx: 14, fill: '#ffffff', stroke: '#cbd5e1', 'stroke-width': 2 }));
+
+        // Top Entrance & Registration Banner
+        svg.appendChild(svgEl('rect', { x: 44, y: 30, width: 822, height: 42, rx: 8, fill: '#f1f5f9', stroke: '#cbd5e1', 'stroke-width': 1 }));
+        svg.appendChild(svgEl('text', { x: 455, y: 55, 'text-anchor': 'middle', fill: '#334155', 'font-size': 13, 'font-weight': 700, 'letter-spacing': '0.06em' }, 'MAIN ENTRANCE · ATTENDEE REGISTRATION LOBBY · ZONE A: MAIN EXHIBIT HALL (108 BOOTHS)'));
+
+        // Aisle Guides in Main Hall
+        ['AISLE 100', 'AISLE 200', 'AISLE 300'].forEach(function (label, idx) {
+          const y = 216 + idx * 138;
+          svg.appendChild(svgEl('line', { x1: 44, y1: y, x2: 866, y2: y, stroke: '#e2e8f0', 'stroke-width': 1, 'stroke-dasharray': '5,5' }));
+          svg.appendChild(svgEl('text', { x: 455, y: y - 4, 'text-anchor': 'middle', fill: '#94a3b8', 'font-size': 10, 'font-weight': 700, 'letter-spacing': '0.1em' }, label));
+        });
+
+        // Sponsor Pavilion Enclosure
+        svg.appendChild(svgEl('rect', { x: 32, y: 516, width: 846, height: 184, rx: 10, fill: '#f8fafc', stroke: '#94a3b8', 'stroke-width': 1.2, 'stroke-dasharray': '4,3' }));
+        svg.appendChild(svgEl('text', { x: 48, y: 536, fill: '#0f172a', 'font-size': 11, 'font-weight': 700, 'letter-spacing': '0.06em' }, 'ZONE B: SPONSOR PAVILION (16 PREMIUM 20×20 & 10×20 ISLANDS)'));
+
+        // Food & Beverage Corner Enclosure
+        svg.appendChild(svgEl('rect', { x: 892, y: 30, width: 236, height: 670, rx: 10, fill: '#fefce8', stroke: '#e2e8f0', 'stroke-width': 1.2 }));
+        svg.appendChild(svgEl('text', { x: 1010, y: 56, 'text-anchor': 'middle', fill: '#854d0e', 'font-size': 11, 'font-weight': 700, 'letter-spacing': '0.05em' }, 'ZONE C: FOOD & BEVERAGE'));
+        svg.appendChild(svgEl('text', { x: 1010, y: 74, 'text-anchor': 'middle', fill: '#a16207', 'font-size': 10, 'font-weight': 600 }, '20 SAMPLING & CAFE BOOTHS'));
+        svg.appendChild(svgEl('rect', { x: 906, y: 674, width: 214, height: 20, rx: 4, fill: '#f1f5f9', stroke: '#cbd5e1' }));
+        svg.appendChild(svgEl('text', { x: 1013, y: 688, 'text-anchor': 'middle', fill: '#64748b', 'font-size': 9.5, 'font-weight': 600 }, 'SERVICE LOADING DOCK & RESTROOMS'));
+
+        // Render all 144 Booths
+        state.booths.forEach(function (b) {
+          const st = STATUS_STYLES[b.status] || STATUS_STYLES.Available;
+          const isMatch = matchesFilters(b);
+          const isSelected = b.id === state.selectedId;
+          const cls = 'booth-group' + (isSelected ? ' selected' : '') + (isMatch ? '' : ' dimmed');
+
+          const g = svgEl('g', { class: cls, 'data-booth-id': b.id });
+          g.appendChild(svgEl('title', {}, b.id + ' (' + b.size + ') — ' + b.status + (b.exhibitor ? ': ' + b.exhibitor : ' · $' + b.price)));
+          g.appendChild(svgEl('rect', {
+            class: 'booth-rect',
+            x: b.x, y: b.y, width: b.w, height: b.h, rx: 4,
+            fill: st.fill, stroke: st.stroke, 'stroke-width': isSelected ? 3 : 1.3
+          }));
+          g.appendChild(svgEl('text', {
+            x: b.x + b.w / 2,
+            y: b.y + (b.w >= 80 ? 22 : 20),
+            'text-anchor': 'middle',
+            fill: st.text,
+            'font-family': 'ui-monospace, Menlo, monospace',
+            'font-size': b.w >= 80 ? 11 : 9.5,
+            'font-weight': 700
+          }, b.id));
+
+          if (b.w >= 80) {
+            const subTxt = b.exhibitor ? b.exhibitor.slice(0, 14) : b.size + ' · $' + b.price;
+            g.appendChild(svgEl('text', {
+              x: b.x + b.w / 2,
+              y: b.y + 36,
+              'text-anchor': 'middle',
+              fill: st.text,
+              'font-size': 8.5,
+              opacity: 0.9
+            }, subTxt));
+          } else {
+            g.appendChild(svgEl('text', {
+              x: b.x + b.w / 2,
+              y: b.y + 32,
+              'text-anchor': 'middle',
+              fill: st.text,
+              'font-size': 7.5,
+              opacity: 0.8
+            }, b.status === 'Available' ? '$' + b.price : b.status.slice(0, 4)));
+          }
+
+          g.addEventListener('click', function () {
+            state.selectedId = b.id;
+            renderSvgMap();
+            renderInspector();
+          });
+
+          svg.appendChild(g);
+        });
+
+        viewport.appendChild(svg);
+        document.getElementById('zoomReadout').textContent = Math.round(state.zoom * 100) + '%';
+      }
+
+      function renderInspector() {
+        const booth = state.booths.find(function (b) { return b.id === state.selectedId; }) || state.booths[0];
+        const card = document.getElementById('boothDetailCard');
+        clearNode(card);
+
+        const st = STATUS_STYLES[booth.status] || STATUS_STYLES.Available;
+
+        card.appendChild(el('div', { className: 'insp-header' }, [
+          el('span', { className: 'booth-badge', text: 'Booth #' + booth.id }),
+          el('span', {
+            className: 'status-chip',
+            text: booth.status,
+            style: { background: st.chipBg, color: st.chipInk }
+          })
+        ]));
+
+        const rows = [
+          ['Zone', booth.zone],
+          ['Dimensions', booth.size + (booth.corner ? ' (Corner)' : ' (Inline)')],
+          ['Booth Rate', '$' + booth.price.toLocaleString('en-US')],
+          ['Exhibitor', booth.exhibitor || 'Open for Reservation'],
+          ['Category', booth.category]
+        ];
+        rows.forEach(function (r) {
+          card.appendChild(el('div', { className: 'detail-row' }, [
+            el('span', { className: 'detail-key', text: r[0] }),
+            el('span', { className: 'detail-val', text: r[1] })
+          ]));
+        });
+
+        document.getElementById('editStatus').value = booth.status;
+        document.getElementById('editExhibitor').value = booth.exhibitor;
+        document.getElementById('editCategory').value = booth.category;
+      }
+
+      function renderMatchList() {
+        const list = document.getElementById('matchList');
+        clearNode(list);
+        const matches = state.booths.filter(matchesFilters);
+        document.getElementById('matchCount').textContent = String(matches.length) + ' / ' + state.booths.length;
+
+        matches.slice(0, 40).forEach(function (b) {
+          const st = STATUS_STYLES[b.status] || STATUS_STYLES.Available;
+          list.appendChild(el('div', {
+            className: 'match-row',
+            onClick: function () {
+              state.selectedId = b.id;
+              renderSvgMap();
+              renderInspector();
+            }
+          }, [
+            el('div', {}, [
+              el('strong', { text: '#' + b.id + ' ', style: { fontFamily: 'var(--font-mono)' } }),
+              el('span', { text: b.exhibitor || (b.size + ' · $' + b.price), style: { color: '#475569' } })
+            ]),
+            el('span', {
+              text: b.status,
+              style: { fontSize: '10.5px', fontWeight: '700', padding: '2px 7px', borderRadius: '9999px', background: st.chipBg, color: st.chipInk }
+            })
+          ]));
+        });
+      }
+
+      function renderAll() {
+        renderKpis();
+        renderStatusPills();
+        renderSvgMap();
+        renderInspector();
+        renderMatchList();
+      }
+
+      // Bind Controls
+      document.getElementById('searchInput').addEventListener('input', function (ev) {
+        state.query = String(ev.target.value || '').trim();
+        renderSvgMap();
+        renderMatchList();
+      });
+
+      document.getElementById('zoneFilter').addEventListener('change', function (ev) {
+        state.zone = ev.target.value;
+        renderSvgMap();
+        renderMatchList();
+      });
+
+      document.getElementById('btnZoomIn').addEventListener('click', function () {
+        state.zoom = Math.min(2.0, Math.round((state.zoom + 0.2) * 100) / 100);
+        renderSvgMap();
+      });
+
+      document.getElementById('btnZoomOut').addEventListener('click', function () {
+        state.zoom = Math.max(0.7, Math.round((state.zoom - 0.2) * 100) / 100);
+        renderSvgMap();
+      });
+
+      document.getElementById('btnResetView').addEventListener('click', function () {
+        state.zoom = 1;
+        state.panX = 0;
+        state.panY = 0;
+        renderSvgMap();
+      });
+
+      // Drag Pan on SVG Viewport
+      const viewportEl = document.getElementById('svgViewport');
+      viewportEl.addEventListener('pointerdown', function (ev) {
+        if (ev.target.closest('.booth-group')) return;
+        state.dragging = true;
+        state.dragStartX = ev.clientX;
+        state.dragStartY = ev.clientY;
+        viewportEl.classList.add('dragging');
+      });
+      window.addEventListener('pointermove', function (ev) {
+        if (!state.dragging) return;
+        const dx = (ev.clientX - state.dragStartX) / state.zoom;
+        const dy = (ev.clientY - state.dragStartY) / state.zoom;
+        state.dragStartX = ev.clientX;
+        state.dragStartY = ev.clientY;
+        state.panX += dx;
+        state.panY += dy;
+        renderSvgMap();
+      });
+      window.addEventListener('pointerup', function () {
+        state.dragging = false;
+        viewportEl.classList.remove('dragging');
+      });
+
+      // Single Booth Editor
+      document.getElementById('saveBoothBtn').addEventListener('click', function () {
+        const booth = state.booths.find(function (b) { return b.id === state.selectedId; });
+        if (!booth) return;
+        booth.status = document.getElementById('editStatus').value;
+        booth.exhibitor = booth.status === 'Available' ? '' : String(document.getElementById('editExhibitor').value || '').trim();
+        booth.category = String(document.getElementById('editCategory').value || '').trim() || booth.category;
+        renderAll();
+        showToast('Updated Booth #' + booth.id + ' -> ' + booth.status);
+      });
+
+      // CSV / JSON Sync Drawer
+      const drawer = document.getElementById('syncDrawer');
+      const syncTextArea = document.getElementById('syncTextArea');
+      const drawerStatus = document.getElementById('drawerStatus');
+
+      const SAMPLE_BATCH_CSV = [
+        'id,status,exhibitor,category,price',
+        '103,Sold,Pacific Cedar Decks,Landscaping & Outdoor,950',
+        '104,Reserved,Rainier Heat Pumps,Smart Home & HVAC,950',
+        'S14,Sponsor,Northwest Regional Bank,Title / Gold Sponsor,2100',
+        'F01,Sold,Cascade Espresso Bar,Craft Coffee & Roasters,1250',
+        '108,Available,,Open Inline / Corner,1100'
+      ].join('\n');
+
+      document.getElementById('openImportDrawer').addEventListener('click', function () {
+        drawer.classList.remove('hidden');
+      });
+      document.getElementById('closeImportDrawer').addEventListener('click', function () {
+        drawer.classList.add('hidden');
+      });
+      drawer.addEventListener('click', function (ev) {
+        if (ev.target === drawer) drawer.classList.add('hidden');
+      });
+
+      document.getElementById('quickExportCsv').addEventListener('click', function () {
+        downloadBlob('expo-floorplan-144-booths.csv', serializeBoothsToCsv(state.booths), 'text/csv;charset=utf-8');
+        showToast('Exported 144 booths to CSV');
+      });
+      document.getElementById('drawerExportCsv').addEventListener('click', function () {
+        downloadBlob('expo-floorplan-144-booths.csv', serializeBoothsToCsv(state.booths), 'text/csv;charset=utf-8');
+        drawerStatus.textContent = 'Exported all ' + state.booths.length + ' booths to expo-floorplan-144-booths.csv.';
+      });
+      document.getElementById('drawerExportJson').addEventListener('click', function () {
+        downloadBlob('expo-floorplan-144-booths.json', JSON.stringify(state.booths, null, 2), 'application/json;charset=utf-8');
+        drawerStatus.textContent = 'Exported all ' + state.booths.length + ' booths to expo-floorplan-144-booths.json.';
+      });
+      document.getElementById('drawerLoadSample').addEventListener('click', function () {
+        syncTextArea.value = SAMPLE_BATCH_CSV;
+        drawerStatus.textContent = 'Loaded 5-row sample update CSV. Click "Apply Bulk Status Update to Map".';
+      });
+      document.getElementById('quickSampleBatch').addEventListener('click', function () {
+        const res = applyBulkUpdates(state.booths, SAMPLE_BATCH_CSV);
+        renderAll();
+        showToast('Applied 5-booth bulk update (' + res.updated + ' booths flipped live)');
+      });
+      document.getElementById('fileUploadInput').addEventListener('change', function (ev) {
+        const file = ev.target.files && ev.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          syncTextArea.value = String(reader.result || '');
+          drawerStatus.textContent = 'Loaded ' + file.name + '. Click "Apply Bulk Status Update to Map".';
+        };
+        reader.readAsText(file);
+      });
+      document.getElementById('applyImportBtn').addEventListener('click', function () {
+        const res = applyBulkUpdates(state.booths, syncTextArea.value);
+        if (res.error) {
+          drawerStatus.textContent = 'Import error: ' + res.error;
+          return;
+        }
+        renderAll();
+        drawerStatus.textContent = 'Success: updated ' + res.updated + ' booth(s) live on the SVG floor plan.';
+        showToast('Updated ' + res.updated + ' booths from CSV/JSON');
+      });
+
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

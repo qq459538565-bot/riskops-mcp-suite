@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SpecPack Handoff — Offline Archival Redline Spec &amp; AI DESIGN.md Exporter</title>
+  <meta name="description" content="Export self-contained air-gapped HTML redline viewers, W3C design tokens, Tailwind v4 themes, and Cursor/Claude-Code-ready DESIGN.md bundles in one click." />
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --surface: #ffffff;
+      --subtle: #f1f3f6;
+      --ink: #111827;
+      --ink-2: #4b5563;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --border-strong: #d1d5db;
+      --blue: #2563eb;
+      --blue-hover: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --rose: #e11d48;
+      --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .header-inner {
+      height: 62px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.015em;
+    }
+    .brand-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      background: var(--ink);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .nav-links a {
+      color: var(--ink-2);
+      text-decoration: none;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+    .btn-primary {
+      background: var(--blue);
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--blue-hover); }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover { background: var(--subtle); }
+    .btn-sm {
+      padding: 8px 13px;
+      font-size: 13px;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 40px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 12px;
+      border-radius: 9999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-2);
+      margin-bottom: 18px;
+    }
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 9999px;
+      background: var(--green);
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-size: clamp(30px, 4.4vw, 46px);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+    }
+    .hero-sub {
+      margin: 0 0 28px;
+      font-size: 17px;
+      color: var(--ink-2);
+      max-width: 680px;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .hero-meta {
+      font-size: 12px;
+      color: var(--muted);
+      font-family: var(--font-mono);
+    }
+
+    /* Live Preview Window */
+    .preview-shell {
+      margin: 32px 0 56px;
+      background: #0e1116;
+      border: 1px solid #263042;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px -16px rgba(15, 18, 24, 0.25);
+    }
+    .preview-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: #141922;
+      border-bottom: 1px solid #263042;
+      color: #cbd5e1;
+      font-size: 12px;
+    }
+    .preview-dots {
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 9999px;
+      background: #334155;
+    }
+    .preview-frame {
+      display: block;
+      width: 100%;
+      height: 620px;
+      border: none;
+      background: #0e1116;
+    }
+
+    /* Sections */
+    .section {
+      padding: 44px 0;
+      border-top: 1px solid var(--border);
+    }
+    .section-title {
+      margin: 0 0 8px;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+    .section-sub {
+      margin: 0 0 28px;
+      color: var(--ink-2);
+      font-size: 15px;
+      max-width: 660px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .card.featured {
+      border: 2px solid var(--blue);
+    }
+    .file-pill {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--subtle);
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    /* Pricing */
+    .price-line {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin: 12px 0 8px;
+      font-variant-numeric: tabular-nums;
+    }
+    .price-num {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+    .price-period {
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .tier-badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 9999px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      margin-left: 8px;
+    }
+    .check-list {
+      list-style: none;
+      padding: 0;
+      margin: 14px 0 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+    .check-list li::before {
+      content: "✓ ";
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    /* Waitlist Card */
+    .waitlist-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .input, .select {
+      width: 100%;
+      height: 42px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14px;
+    }
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .status-msg {
+      margin-top: 8px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 13px;
+      display: none;
+    }
+    .status-msg.ok {
+      display: block;
+      background: var(--green-soft);
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+    }
+    .status-msg.fallback {
+      display: block;
+      background: #fffbeb;
+      color: #92400e;
+      border: 1px solid #fde68a;
+    }
+    .status-msg a {
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 44px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 900px) {
+      .grid-4, .grid-3, .grid-2, .waitlist-box { grid-template-columns: 1fr; }
+      .preview-frame { height: 480px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-icon">SP</span>
+        <span>SpecPack Handoff</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#preview">Interactive Demo</a>
+        <a href="#bundle">Inside the ZIP</a>
+        <a href="#pricing">Annual Pricing</a>
+        <a href="#waitlist">Early Access</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" id="navDownloadBtn" href="./specpack-demo-v1.zip" download="specpack-demo-v1.zip">Download Demo ZIP</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="eyebrow-dot"></span>
+        <span>Offline Archival Redline Spec &amp; AI DESIGN.md Exporter</span>
+      </div>
+      <h1>Air-Gapped Redline Specs &amp; Cursor-Ready <code>DESIGN.md</code> in One Portable ZIP.</h1>
+      <p class="hero-sub">
+        Turn multi-screen UI frames into a permanent, zero-dependency offline redline viewer plus structured
+        <code>DESIGN.md</code>, W3C <code>tokens.json</code>, and Tailwind v4 <code>@theme</code> files.
+        Built for agency client archives, regulated environments, and zero-rate-limit AI coding agents.
+      </p>
+      <div class="hero-cta-row">
+        <a class="btn btn-primary" id="heroDownloadBtn" href="./specpack-demo-v1.zip" download="specpack-demo-v1.zip">
+          Download 5-Screen Demo Kit (ZIP)
+        </a>
+        <a class="btn btn-secondary" id="openFullscreenBtn" href="./demo-kit/index.html" target="_blank" rel="noopener">
+          Open Full-Screen Offline Inspector
+        </a>
+        <a class="btn btn-secondary" href="#waitlist">Join Early Access Waitlist</a>
+      </div>
+      <div class="hero-meta">
+        100% local HTML/JS archive · Zero external CDNs · Works directly from file:// · 5 B2B SaaS screens included
+      </div>
+    </section>
+
+    <section id="preview" class="preview-shell" aria-label="Embedded Interactive Spec Inspector">
+      <div class="preview-bar">
+        <div class="preview-dots">
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span style="margin-left: 8px; font-family: var(--font-mono);">specpack-demo-v1.zip / index.html (live embedded preview)</span>
+        </div>
+        <a href="./demo-kit/index.html" target="_blank" rel="noopener" style="color: #93c5fd; text-decoration: none; font-weight: 600;">
+          Pop Out Inspector ↗
+        </a>
+      </div>
+      <iframe
+        class="preview-frame"
+        src="./demo-kit/index.html"
+        title="SpecPack Handoff Interactive Offline Redline Inspector Preview"
+        loading="lazy"
+      ></iframe>
+    </section>
+
+    <section id="bundle" class="section">
+      <h2 class="section-title">What Ships Inside Every Archival Bundle</h2>
+      <p class="section-sub">
+        Four clean, version-controllable files you can commit straight to Git, attach to a client milestone deliverable, or hand directly to Cursor, Claude Code, and Windsurf.
+      </p>
+      <div class="grid-4">
+        <div class="card">
+          <span class="file-pill">index.html</span>
+          <h3>Interactive Redline Viewer</h3>
+          <p>Zero-dependency offline spec workbench with live pixel spacing guides, semantic color swatches, typography specs, and 1-click CSS / Tailwind v4 / React TSX copy.</p>
+        </div>
+        <div class="card">
+          <span class="file-pill">DESIGN.md</span>
+          <h3>AI Coding-Agent Spec</h3>
+          <p>Structured component hierarchy, 4px grid rules, exact states, and implementation guardrails formatted for deterministic Cursor &amp; Claude Code generation.</p>
+        </div>
+        <div class="card">
+          <span class="file-pill">tokens.json</span>
+          <h3>W3C Design Tokens</h3>
+          <p>Standard DTCG JSON token registry for surfaces, inks, borders, radii, shadows, and typography scales ready for Style Dictionary or CI pipelines.</p>
+        </div>
+        <div class="card">
+          <span class="file-pill">tailwind.theme.css</span>
+          <h3>Tailwind v4 @theme</h3>
+          <p>Drop-in CSS variables aligned 1:1 with every inspected component so generated UI matches approved design tokens without hardcoded hex drift.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Why Teams Archive Specs Locally</h2>
+      <p class="section-sub">
+        Cloud links expire, permissions break across client organizations, and pasting PNG screenshots into AI coding tools loses exact spacing and token semantics.
+      </p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Permanent Client Handoff</h3>
+          <p>Deliver a self-contained ZIP with every milestone invoice. Engineers on air-gapped or VPN-locked machines open <code>index.html</code> offline years later with zero login walls.</p>
+        </div>
+        <div class="card">
+          <h3>Zero-Rate-Limit AI Context</h3>
+          <p>Commit <code>DESIGN.md</code> and <code>tokens.json</code> into your repo once. Every coding agent turn reads exact geometry and semantic tokens locally with zero API quota spikes.</p>
+        </div>
+        <div class="card">
+          <h3>Audit-Ready Security Hygiene</h3>
+          <p>Runs locally with zero cloud uploads and zero third-party script dependencies — designed for fintech, healthcare, defense, and strict agency NDA workflows.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <h2 class="section-title">Simple Annual Licensing (No Per-Viewer Tax)</h2>
+      <p class="section-sub">
+        Start with 5 free archival exports to test with your own screens. Upgrade only when your team ships client handoffs or repo specs regularly.
+      </p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Solo Annual</h3>
+          <div class="price-line">
+            <span class="price-num">$49</span>
+            <span class="price-period">/ year (1 seat)</span>
+          </div>
+          <p>For independent product designers and frontend engineers shipping archival handoffs and AI agent specs.</p>
+          <ul class="check-list">
+            <li>5 lifetime free exports before upgrading</li>
+            <li>Unlimited offline HTML redline archives</li>
+            <li>DESIGN.md + AGENT_SPEC.md + W3C tokens.json</li>
+            <li>Tailwind v4 @theme &amp; React/TSX snippet exporter</li>
+          </ul>
+          <a class="btn btn-secondary" href="#waitlist" data-plan-select="solo_49_yr">Reserve Solo ($49/yr)</a>
+        </div>
+        <div class="card featured">
+          <h3>Team / Agency 5-Seat <span class="tier-badge">Best Value</span></h3>
+          <div class="price-line">
+            <span class="price-num">$149</span>
+            <span class="price-period">/ year (5 seats · $29.80/seat)</span>
+          </div>
+          <p>For digital agencies and product squads delivering white-label offline spec packages to clients and engineering teams.</p>
+          <ul class="check-list">
+            <li>5 licensed seats under one annual invoice</li>
+            <li>White-label studio header on exported HTML archives</li>
+            <li>Shared semantic token naming presets across projects</li>
+            <li>Priority support &amp; schema updates included</li>
+          </ul>
+          <a class="btn btn-primary" href="#waitlist" data-plan-select="team_149_yr">Reserve Team 5-Seat ($149/yr)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="waitlist" class="section">
+      <div class="waitlist-box">
+        <div>
+          <h2 class="section-title">Get Early Access + 25% Launch Discount</h2>
+          <p class="section-sub" style="margin-bottom: 12px;">
+            We are validating the exact export schema with design-engineering teams before opening public checkout. Download the 5-screen demo ZIP above, inspect it offline, and drop your email to get first access to the exporter build.
+          </p>
+          <p style="font-size: 13px; color: var(--muted); margin: 0;">
+            Direct questions or custom schema requests:
+            <a href="mailto:support@localledgerstudio.xyz" style="color: var(--blue); font-weight: 600;">support@localledgerstudio.xyz</a>
+          </p>
+        </div>
+
+        <form id="waitlistForm" class="form-row" novalidate>
+          <input type="text" name="website" id="hpWebsite" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <label for="wlEmail" style="font-size: 12px; font-weight: 600; color: var(--ink-2);">Work or Studio Email</label>
+          <input id="wlEmail" name="email" type="email" required class="input" placeholder="you@studio.com" autocomplete="email" />
+          <label for="wlPlan" style="font-size: 12px; font-weight: 600; color: var(--ink-2);">Preferred License Tier</label>
+          <select id="wlPlan" name="plan" class="select">
+            <option value="solo_49_yr">Solo Annual ($49/yr)</option>
+            <option value="team_149_yr" selected>Team 5-Seat Annual ($149/yr)</option>
+            <option value="airgap_custom">Air-Gapped Enterprise Inquiry</option>
+          </select>
+          <button type="submit" id="wlSubmitBtn" class="btn btn-primary" style="margin-top: 4px;">
+            Notify Me &amp; Lock 25% Early Access
+          </button>
+          <div id="wlStatus" class="status-msg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <span>SpecPack Handoff · LocalLedger Studio · Offline Archival Redline &amp; AI Spec Exporter</span>
+      <span>Contact: <a href="mailto:support@localledgerstudio.xyz" style="color: var(--ink-2);">support@localledgerstudio.xyz</a></span>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Gateway Contract Verified against riskops-api-gateway-repo/src/funnel.mjs:
+       * - Telemetry endpoint is POST /v1/t (NOT /v1/events).
+       * - ALLOWED_SITES currently permits: adpack, mailpack, hub, einvoice, propguard, craguard, tradeguard.
+       *   To guarantee zero HTTP 400 errors before a gateway allowlist update adds 'specpack',
+       *   telemetry uses whitelisted site='hub' + whitelisted events ('page_view', 'sample_run', 'waitlist_open').
+       * - POST /v1/waitlist natively accepts product='specpack-handoff' via normalizeProduct regex (HTTP 200).
+       * - CORS allows *.localledgerstudio.xyz and http://localhost:*; file:// uses mailto fallback cleanly.
+       */
+      const API_BASE = 'https://api.localledgerstudio.xyz';
+      const WAITLIST_URL = API_BASE + '/v1/waitlist';
+      const TELEMETRY_URL = API_BASE + '/v1/t';
+      const SUPPORT_EMAIL = 'support@localledgerstudio.xyz';
+
+      function detectSource() {
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const raw = (params.get('utm_source') || params.get('source') || '').trim().toLowerCase();
+          if (raw) return raw;
+          if (document.referrer) {
+            const refHost = new URL(document.referrer).hostname.toLowerCase();
+            if (refHost.includes('reddit')) return 'reddit';
+            if (refHost.includes('github')) return 'github';
+            if (refHost.includes('figma')) return 'figma';
+            if (refHost.includes('google')) return 'google';
+          }
+        } catch (err) {
+          return 'direct';
+        }
+        return 'direct';
+      }
+
+      function isGatewayOriginEligible() {
+        if (window.location.protocol !== 'http:' && window.location.protocol !== 'https:') {
+          return false;
+        }
+        const host = window.location.hostname.toLowerCase();
+        return (
+          host === 'localhost' ||
+          host === '127.0.0.1' ||
+          host === 'localledgerstudio.xyz' ||
+          host.endsWith('.localledgerstudio.xyz')
+        );
+      }
+
+      function sendTelemetry(eventName) {
+        if (!isGatewayOriginEligible()) return;
+        const payload = JSON.stringify({
+          site: 'hub',
+          event: eventName,
+          source: detectSource()
+        });
+        try {
+          fetch(TELEMETRY_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: payload,
+            keepalive: true
+          }).catch(function () {});
+        } catch (err) {
+          // Non-blocking telemetry
+        }
+      }
+
+      function setStatusMessage(elBox, kind, text, mailtoHref, mailtoLabel) {
+        while (elBox.firstChild) elBox.removeChild(elBox.firstChild);
+        elBox.className = 'status-msg ' + kind;
+        elBox.appendChild(document.createTextNode(text));
+        if (mailtoHref && mailtoLabel) {
+          elBox.appendChild(document.createTextNode(' '));
+          const link = document.createElement('a');
+          link.setAttribute('href', mailtoHref);
+          link.textContent = mailtoLabel;
+          elBox.appendChild(link);
+        }
+      }
+
+      sendTelemetry('page_view');
+
+      ['navDownloadBtn', 'heroDownloadBtn', 'openFullscreenBtn'].forEach(function (id) {
+        const btn = document.getElementById(id);
+        if (btn) {
+          btn.addEventListener('click', function () {
+            sendTelemetry('sample_run');
+          });
+        }
+      });
+
+      document.querySelectorAll('[data-plan-select]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const select = document.getElementById('wlPlan');
+          if (select) select.value = link.getAttribute('data-plan-select');
+          sendTelemetry('waitlist_open');
+        });
+      });
+
+      const form = document.getElementById('waitlistForm');
+      const statusBox = document.getElementById('wlStatus');
+      const submitBtn = document.getElementById('wlSubmitBtn');
+
+      form.addEventListener('submit', async function (ev) {
+        ev.preventDefault();
+        const email = String(document.getElementById('wlEmail').value || '').trim().toLowerCase();
+        const plan = String(document.getElementById('wlPlan').value || 'team_149_yr');
+        const hp = String(document.getElementById('hpWebsite').value || '');
+
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          setStatusMessage(statusBox, 'fallback', 'Please enter a valid work or studio email address.');
+          return;
+        }
+
+        const mailtoHref =
+          'mailto:' + SUPPORT_EMAIL +
+          '?subject=' + encodeURIComponent('SpecPack Handoff Early Access (' + plan + ')') +
+          '&body=' + encodeURIComponent('Please add ' + email + ' to the SpecPack Handoff early access list (Tier: ' + plan + ').');
+
+        if (!isGatewayOriginEligible()) {
+          setStatusMessage(
+            statusBox,
+            'fallback',
+            'You are viewing this smoke-test page offline from local disk. Click to reserve early access via email:',
+            mailtoHref,
+            'Email ' + SUPPORT_EMAIL
+          );
+          return;
+        }
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Saving...';
+
+        try {
+          const res = await fetch(WAITLIST_URL, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              product: 'specpack-handoff',
+              email: email,
+              plan: plan,
+              promo_code: 'EARLY25',
+              source: detectSource(),
+              path: window.location.pathname || '/specpack',
+              website: hp
+            })
+          });
+          const data = await res.json().catch(function () { return {}; });
+          if (res.ok && data.ok) {
+            setStatusMessage(
+              statusBox,
+              'ok',
+              'Spot reserved for ' + email + ' (' + plan + ' · EARLY25 locked). Watch your inbox for the first exporter build.'
+            );
+            form.reset();
+          } else {
+            setStatusMessage(
+              statusBox,
+              'fallback',
+              'Waitlist endpoint returned HTTP ' + res.status + '. Reserve directly via email:',
+              mailtoHref,
+              'Send email to ' + SUPPORT_EMAIL
+            );
+          }
+        } catch (err) {
+          setStatusMessage(
+            statusBox,
+            'fallback',
+            'Network unavailable right now. Reserve directly via email:',
+            mailtoHref,
+            'Send email to ' + SUPPORT_EMAIL
+          );
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = 'Notify Me & Lock 25% Early Access';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
