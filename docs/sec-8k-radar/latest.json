@@ -1,48 +1,18 @@
 {
-  "updatedAt": "2026-11-27",
-  "latestFilingDate": "2026-11-25",
-  "cashtags": "$CRMT $LEGO $AREC $TRNR $PMI",
+  "updatedAt": "2026-12-01",
+  "latestFilingDate": "2026-11-30",
+  "cashtags": "$HLSQ $PMI $QSPC $MDCX $PASG",
   "count": 5,
   "items": [
     {
-      "filingDate": "2026-11-25",
-      "ticker": "CRMT",
-      "companyName": "AMERICAS CARMART INC",
+      "filingDate": "2026-11-30",
+      "ticker": "HLSQ",
+      "companyName": "Tessera Defense & Homeland Security Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "1.03, 3.01, 5.02",
-      "redFlags": "Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm"
-    },
-    {
-      "filingDate": "2026-11-25",
-      "ticker": "LEGO",
-      "companyName": "Legato Merger Corp. IV",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/legatomerger4_8k.htm"
-    },
-    {
-      "filingDate": "2026-11-25",
-      "ticker": "AREC",
-      "companyName": "American Resources Corp",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007314/arec_8ka.htm"
-    },
-    {
-      "filingDate": "2026-11-27",
-      "ticker": "TRNR",
-      "companyName": "Interactive Strength, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event; Immediate Effective Departure",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1785056/000119312526480235/trnr-20261125.htm"
+      "secItems": "4.01, 5.02",
+      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm"
     },
     {
       "filingDate": "2026-11-27",
@@ -53,6 +23,36 @@
       "secItems": "4.01",
       "redFlags": "Material Weakness in Internal Controls; Substantial Doubt / Going Concern",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm"
+    },
+    {
+      "filingDate": "2026-11-30",
+      "ticker": "QSPC",
+      "companyName": "Quantum Space, Inc.",
+      "riskScore": 98,
+      "severity": "RED",
+      "secItems": "3.01, 4.01, 5.02",
+      "redFlags": "High-Severity Exchange / Governance Filing Alert",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea0312588-8k_quantum.htm"
+    },
+    {
+      "filingDate": "2026-11-30",
+      "ticker": "MDCX",
+      "companyName": "Medicus Pharma Ltd.",
+      "riskScore": 97,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm"
+    },
+    {
+      "filingDate": "2026-11-30",
+      "ticker": "PASG",
+      "companyName": "Remix Therapeutics, Inc.",
+      "riskScore": 92,
+      "severity": "RED",
+      "secItems": "4.01, 5.02",
+      "redFlags": "Material Weakness in Internal Controls",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm"
     }
   ]
 }

@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-11-27)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-01)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -6,11 +6,11 @@
 
 | Filing Date | Company | Risk Score | SEC Items | Forensic Red Flags | Source |
 | :--- | :--- | :---: | :---: | :--- | :---: |
-| 2026-11-25 | **CRMT** (AMERICAS CARMART INC) | `RED 100/100` | `1.03, 3.01, 5.02` | Chapter 11 / Insolvency Filing | [SEC Filing](https://www.sec.gov/Archives/edgar/data/799850/000117184326007728/f8ka_112426.htm) |
-| 2026-11-25 | **LEGO** (Legato Merger Corp. IV) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement; Material Weakness in Internal Controls | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2087450/000182912626012882/legatomerger4_8k.htm) |
-| 2026-11-25 | **AREC** (American Resources Corp) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1590715/000147793226007314/arec_8ka.htm) |
+| 2026-11-30 | **HLSQ** (Tessera Defense & Homeland Security Inc.) | `RED 100/100` | `4.01, 5.02` | Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm) |
+| 2026-11-30 | **QSPC** (Quantum Space, Inc.) | `RED 98/100` | `3.01, 4.01, 5.02` | — | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea0312588-8k_quantum.htm) |
+| 2026-11-30 | **MDCX** (Medicus Pharma Ltd.) | `RED 97/100` | `4.01` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm) |
 | 2026-11-27 | **PMI** (Picard Medical, Inc.) | `RED 99/100` | `4.01` | Material Weakness in Internal Controls; Substantial Doubt / Going Concern | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm) |
-| 2026-11-27 | **TRNR** (Interactive Strength, Inc.) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event; Immediate Effective Departure | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1785056/000119312526480235/trnr-20261125.htm) |
+| 2026-11-30 | **PASG** (Remix Therapeutics, Inc.) | `RED 92/100` | `4.01, 5.02` | Material Weakness in Internal Controls | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm) |
 
 ---
 
