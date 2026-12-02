@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-01",
-  "latestFilingDate": "2026-11-30",
-  "cashtags": "$HLSQ $PMI $QSPC $MDCX $PASG",
+  "updatedAt": "2026-12-02",
+  "latestFilingDate": "2026-12-01",
+  "cashtags": "$VISM $SCLX $HLSQ $QSPC $MDCX",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-01",
+      "ticker": "VISM",
+      "companyName": "VISIUM TECHNOLOGIES, INC.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.02",
+      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-01",
+      "ticker": "SCLX",
+      "companyName": "Scilex Holding Co",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/sclx-20261111.htm"
+    },
     {
       "filingDate": "2026-11-30",
       "ticker": "HLSQ",
@@ -13,16 +33,6 @@
       "secItems": "4.01, 5.02",
       "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm"
-    },
-    {
-      "filingDate": "2026-11-27",
-      "ticker": "PMI",
-      "companyName": "Picard Medical, Inc.",
-      "riskScore": 99,
-      "severity": "RED",
-      "secItems": "4.01",
-      "redFlags": "Material Weakness in Internal Controls; Substantial Doubt / Going Concern",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2030617/000143774926038355/pmi20260831_8k.htm"
     },
     {
       "filingDate": "2026-11-30",
@@ -43,16 +53,6 @@
       "secItems": "4.01",
       "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm"
-    },
-    {
-      "filingDate": "2026-11-30",
-      "ticker": "PASG",
-      "companyName": "Remix Therapeutics, Inc.",
-      "riskScore": 92,
-      "severity": "RED",
-      "secItems": "4.01, 5.02",
-      "redFlags": "Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1787297/000119312526482130/d191677d8k.htm"
     }
   ]
 }
