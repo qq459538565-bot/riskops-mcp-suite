@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-02)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-03)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -6,11 +6,11 @@
 
 | Filing Date | Company | Risk Score | SEC Items | Forensic Red Flags | Source |
 | :--- | :--- | :---: | :---: | :--- | :---: |
+| 2026-12-03 | **INV** (Innventure, Inc.) | `RED 100/100` | `1.03` | Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm) |
 | 2026-12-01 | **VISM** (VISIUM TECHNOLOGIES, INC.) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement; Material Weakness in Internal Controls | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm) |
+| 2026-12-02 | **SOBR** (SOBR Safe, Inc.) | `RED 100/100` | `4.01, 5.02` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm) |
 | 2026-12-01 | **SCLX** (Scilex Holding Co) | `RED 100/100` | `4.01` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/sclx-20261111.htm) |
-| 2026-11-30 | **HLSQ** (Tessera Defense & Homeland Security Inc.) | `RED 100/100` | `4.01, 5.02` | Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm) |
-| 2026-11-30 | **QSPC** (Quantum Space, Inc.) | `RED 98/100` | `3.01, 4.01, 5.02` | — | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea0312588-8k_quantum.htm) |
-| 2026-11-30 | **MDCX** (Medicus Pharma Ltd.) | `RED 97/100` | `4.01` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm) |
+| 2026-12-03 | **NCPL** (Netcapital Inc.) | `RED 95/100` | `4.01` | Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm) |
 
 ---
 

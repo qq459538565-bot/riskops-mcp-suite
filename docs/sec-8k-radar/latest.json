@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-02",
-  "latestFilingDate": "2026-12-01",
-  "cashtags": "$VISM $SCLX $HLSQ $QSPC $MDCX",
+  "updatedAt": "2026-12-03",
+  "latestFilingDate": "2026-12-03",
+  "cashtags": "$INV $VISM $SOBR $SCLX $NCPL",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-03",
+      "ticker": "INV",
+      "companyName": "Innventure, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03",
+      "redFlags": "Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
+    },
     {
       "filingDate": "2026-12-01",
       "ticker": "VISM",
@@ -13,6 +23,16 @@
       "secItems": "4.02",
       "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-02",
+      "ticker": "SOBR",
+      "companyName": "SOBR Safe, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.01, 5.02",
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm"
     },
     {
       "filingDate": "2026-12-01",
@@ -25,34 +45,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/sclx-20261111.htm"
     },
     {
-      "filingDate": "2026-11-30",
-      "ticker": "HLSQ",
-      "companyName": "Tessera Defense & Homeland Security Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.01, 5.02",
-      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026124939/ea0313929-8k_tessera.htm"
-    },
-    {
-      "filingDate": "2026-11-30",
-      "ticker": "QSPC",
-      "companyName": "Quantum Space, Inc.",
-      "riskScore": 98,
-      "severity": "RED",
-      "secItems": "3.01, 4.01, 5.02",
-      "redFlags": "High-Severity Exchange / Governance Filing Alert",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea0312588-8k_quantum.htm"
-    },
-    {
-      "filingDate": "2026-11-30",
-      "ticker": "MDCX",
-      "companyName": "Medicus Pharma Ltd.",
-      "riskScore": 97,
+      "filingDate": "2026-12-03",
+      "ticker": "NCPL",
+      "companyName": "Netcapital Inc.",
+      "riskScore": 95,
       "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1997296/000106299326006335/form8k.htm"
+      "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm"
     }
   ]
 }
