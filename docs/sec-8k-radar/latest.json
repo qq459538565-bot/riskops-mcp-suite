@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "latestFilingDate": "2026-12-03",
-  "cashtags": "$INV $VISM $SOBR $SCLX $NCPL",
+  "cashtags": "$INV $SOBR $FTHM $NCPL $FTCI",
   "count": 5,
   "items": [
     {
@@ -15,16 +15,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
     },
     {
-      "filingDate": "2026-12-01",
-      "ticker": "VISM",
-      "companyName": "VISIUM TECHNOLOGIES, INC.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm"
-    },
-    {
       "filingDate": "2026-12-02",
       "ticker": "SOBR",
       "companyName": "SOBR Safe, Inc.",
@@ -35,14 +25,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm"
     },
     {
-      "filingDate": "2026-12-01",
-      "ticker": "SCLX",
-      "companyName": "Scilex Holding Co",
+      "filingDate": "2026-12-04",
+      "ticker": "FTHM",
+      "companyName": "Fathom Holdings Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "4.01",
-      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1820190/000119312526483756/sclx-20261111.htm"
+      "secItems": "3.01, 5.02",
+      "redFlags": "Event of Default / Debt Acceleration; Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926038929/fthm20261203_8k.htm"
     },
     {
       "filingDate": "2026-12-03",
@@ -53,6 +43,16 @@
       "secItems": "4.01",
       "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm"
+    },
+    {
+      "filingDate": "2026-12-04",
+      "ticker": "FTCI",
+      "companyName": "FTC Solar, Inc.",
+      "riskScore": 90,
+      "severity": "RED",
+      "secItems": "3.01",
+      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/ftci-20261201.htm"
     }
   ]
 }
