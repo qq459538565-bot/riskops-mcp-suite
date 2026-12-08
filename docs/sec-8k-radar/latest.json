@@ -1,48 +1,38 @@
 {
-  "updatedAt": "2026-12-04",
-  "latestFilingDate": "2026-12-03",
-  "cashtags": "$INV $SOBR $FTHM $NCPL $FTCI",
+  "updatedAt": "2026-12-08",
+  "latestFilingDate": "2026-12-07",
+  "cashtags": "$SNBH $BRTX $AZIO $FTCI $AGCO",
   "count": 5,
   "items": [
     {
-      "filingDate": "2026-12-03",
-      "ticker": "INV",
-      "companyName": "Innventure, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "1.03",
-      "redFlags": "Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2001557/000200155726000209/innv-20261202.htm"
-    },
-    {
-      "filingDate": "2026-12-02",
-      "ticker": "SOBR",
-      "companyName": "SOBR Safe, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.01, 5.02",
-      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1425627/000147793226007363/sobr_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-04",
-      "ticker": "FTHM",
-      "companyName": "Fathom Holdings Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Event of Default / Debt Acceleration; Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926038929/fthm20261203_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-03",
-      "ticker": "NCPL",
-      "companyName": "Netcapital Inc.",
-      "riskScore": 95,
+      "filingDate": "2026-12-07",
+      "ticker": "SNBH",
+      "companyName": "SENTIENT BRANDS HOLDINGS INC.",
+      "riskScore": 99,
       "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1414767/000149315226055151/form8-k.htm"
+      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm"
+    },
+    {
+      "filingDate": "2026-12-07",
+      "ticker": "BRTX",
+      "companyName": "BioRestorative Therapies, Inc.",
+      "riskScore": 90,
+      "severity": "RED",
+      "secItems": "3.01",
+      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/ea0314664-8k_biorestor.htm"
+    },
+    {
+      "filingDate": "2026-12-07",
+      "ticker": "AZIO",
+      "companyName": "AZIO AI HOLDINGS, INC.",
+      "riskScore": 90,
+      "severity": "RED",
+      "secItems": "3.01",
+      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038976/adom20261204_8k.htm"
     },
     {
       "filingDate": "2026-12-04",
@@ -53,6 +43,16 @@
       "secItems": "3.01",
       "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/ftci-20261201.htm"
+    },
+    {
+      "filingDate": "2026-12-07",
+      "ticker": "AGCO",
+      "companyName": "AGCO CORP /DE",
+      "riskScore": 82,
+      "severity": "AMBER",
+      "secItems": "1.05",
+      "redFlags": "Unauthorized Access / Data Exfiltration",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
     }
   ]
 }
