@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-08)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-09)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -6,11 +6,11 @@
 
 | Filing Date | Company | Risk Score | SEC Items | Forensic Red Flags | Source |
 | :--- | :--- | :---: | :---: | :--- | :---: |
+| 2026-12-08 | **IBOC** (INTERNATIONAL BANCSHARES CORP) | `RED 98/100` | `1.05` | Ransomware / Threat Actor Extortion; Unauthorized Access / Data Exfiltration | [SEC Filing](https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm) |
+| 2026-12-08 | **DRMA** (Dermata Therapeutics, Inc.) | `RED 100/100` | `1.03, 5.02` | Disagreement with Auditor / Reportable Event; Chapter 11 / Insolvency Filing | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/form8-k.htm) |
 | 2026-12-07 | **SNBH** (SENTIENT BRANDS HOLDINGS INC.) | `RED 99/100` | `4.01` | Non-Reliance / Financial Restatement; Material Weakness in Internal Controls | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm) |
-| 2026-12-07 | **AGCO** (AGCO CORP /DE) | `RED 82/100` | `1.05` | Unauthorized Access / Data Exfiltration | [SEC Filing](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm) |
-| 2026-12-07 | **BRTX** (BioRestorative Therapies, Inc.) | `RED 90/100` | `3.01` | Nasdaq / NYSE Deficiency or Delisting Notice | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/ea0314664-8k_biorestor.htm) |
-| 2026-12-07 | **AZIO** (AZIO AI HOLDINGS, INC.) | `RED 90/100` | `3.01` | Nasdaq / NYSE Deficiency or Delisting Notice | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1563568/000143774926038976/adom20261204_8k.htm) |
-| 2026-12-04 | **FTCI** (FTC Solar, Inc.) | `RED 90/100` | `3.01` | Nasdaq / NYSE Deficiency or Delisting Notice | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/ftci-20261201.htm) |
+| 2026-12-08 | **TOMZ** (TOMI Environmental Solutions, Inc.) | `RED 97/100` | `4.01` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm) |
+| 2026-12-08 | **PVIT** (Palisades Venture Inc.) | `RED 87/100` | `4.01` | Substantial Doubt / Going Concern | [SEC Filing](https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm) |
 
 ---
 

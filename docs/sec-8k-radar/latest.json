@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-08",
-  "latestFilingDate": "2026-12-07",
-  "cashtags": "$SNBH $BRTX $AZIO $FTCI $AGCO",
+  "updatedAt": "2026-12-09",
+  "latestFilingDate": "2026-12-08",
+  "cashtags": "$DRMA $SNBH $IBOC $TOMZ $PVIT",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-08",
+      "ticker": "DRMA",
+      "companyName": "Dermata Therapeutics, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event; Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/form8-k.htm"
+    },
     {
       "filingDate": "2026-12-07",
       "ticker": "SNBH",
@@ -15,44 +25,34 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-07",
-      "ticker": "BRTX",
-      "companyName": "BioRestorative Therapies, Inc.",
-      "riskScore": 90,
+      "filingDate": "2026-12-08",
+      "ticker": "IBOC",
+      "companyName": "INTERNATIONAL BANCSHARES CORP",
+      "riskScore": 98,
       "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026127055/ea0314664-8k_biorestor.htm"
-    },
-    {
-      "filingDate": "2026-12-07",
-      "ticker": "AZIO",
-      "companyName": "AZIO AI HOLDINGS, INC.",
-      "riskScore": 90,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1563568/000143774926038976/adom20261204_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-04",
-      "ticker": "FTCI",
-      "companyName": "FTC Solar, Inc.",
-      "riskScore": 90,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1828161/000119312526488410/ftci-20261201.htm"
-    },
-    {
-      "filingDate": "2026-12-07",
-      "ticker": "AGCO",
-      "companyName": "AGCO CORP /DE",
-      "riskScore": 82,
-      "severity": "AMBER",
       "secItems": "1.05",
-      "redFlags": "Unauthorized Access / Data Exfiltration",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm"
+      "redFlags": "Ransomware / Threat Actor Extortion; Unauthorized Access / Data Exfiltration",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
+    },
+    {
+      "filingDate": "2026-12-08",
+      "ticker": "TOMZ",
+      "companyName": "TOMI Environmental Solutions, Inc.",
+      "riskScore": 97,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-08",
+      "ticker": "PVIT",
+      "companyName": "Palisades Venture Inc.",
+      "riskScore": 87,
+      "severity": "AMBER",
+      "secItems": "4.01",
+      "redFlags": "Substantial Doubt / Going Concern",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm"
     }
   ]
 }
