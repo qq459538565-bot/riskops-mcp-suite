@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "latestFilingDate": "2026-12-08",
-  "cashtags": "$DRMA $SNBH $IBOC $TOMZ $PVIT",
+  "cashtags": "$RPID $DRMA $SNBH $IBOC $TOMZ",
   "count": 5,
   "items": [
     {
-      "filingDate": "2026-12-08",
+      "filingDate": "2026-12-09",
+      "ticker": "RPID",
+      "companyName": "RAPID MICRO BIOSYSTEMS, INC.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "3.01, 5.02",
+      "redFlags": "Event of Default / Debt Acceleration; Immediate Effective Departure",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/tm2629893d6_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-09",
       "ticker": "DRMA",
       "companyName": "Dermata Therapeutics, Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "1.03, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event; Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/form8-k.htm"
+      "secItems": "3.01",
+      "redFlags": "Chapter 11 / Insolvency Filing; Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055965/form8-k.htm"
     },
     {
       "filingDate": "2026-12-07",
@@ -43,16 +53,6 @@
       "secItems": "4.01",
       "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-08",
-      "ticker": "PVIT",
-      "companyName": "Palisades Venture Inc.",
-      "riskScore": 87,
-      "severity": "AMBER",
-      "secItems": "4.01",
-      "redFlags": "Substantial Doubt / Going Concern",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2010982/000168316826009348/palisades_8k.htm"
     }
   ]
 }
