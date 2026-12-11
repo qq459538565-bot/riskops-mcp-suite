@@ -1,9 +1,29 @@
 {
-  "updatedAt": "2026-12-10",
-  "latestFilingDate": "2026-12-08",
-  "cashtags": "$RPID $DRMA $SNBH $IBOC $TOMZ",
+  "updatedAt": "2026-12-11",
+  "latestFilingDate": "2026-12-10",
+  "cashtags": "$LVWR $LAB $RPID $IBOC $TOMZ",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-10",
+      "ticker": "LVWR",
+      "companyName": "LiveWire Group, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03",
+      "redFlags": "Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
+    },
+    {
+      "filingDate": "2026-12-10",
+      "ticker": "LAB",
+      "companyName": "TREELINE BIOSCIENCES, INC.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.01, 5.02",
+      "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm"
+    },
     {
       "filingDate": "2026-12-09",
       "ticker": "RPID",
@@ -13,26 +33,6 @@
       "secItems": "3.01, 5.02",
       "redFlags": "Event of Default / Debt Acceleration; Immediate Effective Departure",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/tm2629893d6_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-09",
-      "ticker": "DRMA",
-      "companyName": "Dermata Therapeutics, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Chapter 11 / Insolvency Filing; Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055965/form8-k.htm"
-    },
-    {
-      "filingDate": "2026-12-07",
-      "ticker": "SNBH",
-      "companyName": "SENTIENT BRANDS HOLDINGS INC.",
-      "riskScore": 99,
-      "severity": "RED",
-      "secItems": "4.01",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1358633/000149315226055592/form8-k.htm"
     },
     {
       "filingDate": "2026-12-08",
