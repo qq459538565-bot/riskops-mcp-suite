@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-11",
-  "latestFilingDate": "2026-12-10",
-  "cashtags": "$LVWR $LAB $RPID $IBOC $TOMZ",
+  "updatedAt": "2026-12-12",
+  "latestFilingDate": "2026-12-11",
+  "cashtags": "$TOON $LVWR $BURU $LAB $GRDX",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-11",
+      "ticker": "TOON",
+      "companyName": "Kartoon Studios, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03",
+      "redFlags": "Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/kartoon_8k.htm"
+    },
     {
       "filingDate": "2026-12-10",
       "ticker": "LVWR",
@@ -13,6 +23,16 @@
       "secItems": "1.03",
       "redFlags": "Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
+    },
+    {
+      "filingDate": "2026-12-11",
+      "ticker": "BURU",
+      "companyName": "Nuburu, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "3.01, 4.01",
+      "redFlags": "Material Weakness in Internal Controls; Substantial Doubt / Going Concern",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm"
     },
     {
       "filingDate": "2026-12-10",
@@ -25,34 +45,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm"
     },
     {
-      "filingDate": "2026-12-09",
-      "ticker": "RPID",
-      "companyName": "RAPID MICRO BIOSYSTEMS, INC.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Event of Default / Debt Acceleration; Immediate Effective Departure",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1380106/000110465926135829/tm2629893d6_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-08",
-      "ticker": "IBOC",
-      "companyName": "INTERNATIONAL BANCSHARES CORP",
-      "riskScore": 98,
-      "severity": "RED",
-      "secItems": "1.05",
-      "redFlags": "Ransomware / Threat Actor Extortion; Unauthorized Access / Data Exfiltration",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm"
-    },
-    {
-      "filingDate": "2026-12-08",
-      "ticker": "TOMZ",
-      "companyName": "TOMI Environmental Solutions, Inc.",
-      "riskScore": 97,
+      "filingDate": "2026-12-11",
+      "ticker": "GRDX",
+      "companyName": "GridAI Power Corp.",
+      "riskScore": 99,
       "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/314227/000165495426010441/tomz_8k.htm"
+      "redFlags": "Material Weakness in Internal Controls; Substantial Doubt / Going Concern",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm"
     }
   ]
 }
