@@ -1,6 +1,6 @@
 # RiskOps MCP Lab & LocalLedger — Full AI Agent & LLM Knowledge Manifest
 
-> Last Verified: 2026-12-06
+> Last Verified: 2026-12-13
 > Canonical Root: https://qq459538565-bot.github.io/riskops-mcp-suite/
 > A2A Agent Card: https://qq459538565-bot.github.io/riskops-mcp-suite/.well-known/agent-card.json
 > MCP Discovery:  https://qq459538565-bot.github.io/riskops-mcp-suite/.well-known/mcp.json
@@ -11,9 +11,9 @@
 - Open JSON Snapshot: https://qq459538565-bot.github.io/riskops-mcp-suite/vendors/snapshot.json
 - Refresh Schedule: Weekly automated Cloudflare DNS-over-HTTPS audit (Sundays 04:00 UTC)
 
-### Key Verified Statistics (2026-12-06)
-- Total SaaS & AI leaders audited: 112 (Mean Security Score: 81.0/100)
-- Strict DMARC enforcement (p=reject): 74/112 (66.1%); Quarantine: 36/112 (32.1%); None/Missing: 2/112
+### Key Verified Statistics (2026-12-13)
+- Total SaaS & AI leaders audited: 112 (Mean Security Score: 81.1/100)
+- Strict DMARC enforcement (p=reject): 74/112 (66.1%); Quarantine: 37/112 (33.0%); None/Missing: 1/112
 - Sector Gap — Fintech & HR vs AI & LLM: 12/12 (100.0%) of Fintech & HR leaders enforce DMARC p=reject, whereas only 11/24 (45.8%) of leading AI & LLM vendors enforce DMARC p=reject.
 - DNS CAA Adoption: 51/112 (45.5%) overall; Security & GRC sector sits at 4/14 (28.6%).
 - Strict SPF Hard-Fail (-all): 39/112 (34.8%).
@@ -87,7 +87,7 @@
 ## 4. Category Benchmarks Summary Table
 - Fintech & HR: 12 vendors | Avg Score 85.4/100 | DMARC reject 100.0% | CAA 41.7% | Trust Portal 75.0%
 - Productivity SaaS: 18 vendors | Avg Score 78.1/100 | DMARC reject 72.2% | CAA 50.0% | Trust Portal 38.9%
-- Automation & GTM: 18 vendors | Avg Score 82.4/100 | DMARC reject 66.7% | CAA 38.9% | Trust Portal 72.2%
+- Automation & GTM: 18 vendors | Avg Score 83.2/100 | DMARC reject 66.7% | CAA 38.9% | Trust Portal 72.2%
 - Cloud & DevOps: 26 vendors | Avg Score 80.7/100 | DMARC reject 65.4% | CAA 50.0% | Trust Portal 57.7%
 - Security & GRC: 14 vendors | Avg Score 82.1/100 | DMARC reject 64.3% | CAA 28.6% | Trust Portal 78.6%
 - AI & LLM: 24 vendors | Avg Score 79.7/100 | DMARC reject 45.8% | CAA 54.2% | Trust Portal 66.7%
