@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-12",
-  "latestFilingDate": "2026-12-11",
-  "cashtags": "$TOON $LVWR $BURU $LAB $GRDX",
+  "updatedAt": "2026-12-15",
+  "latestFilingDate": "2026-12-14",
+  "cashtags": "$MSS $TOON $BURU $BNAI $GRDX",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-14",
+      "ticker": "MSS",
+      "companyName": "Maison Solutions Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.02",
+      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/ea0315233-8k_maison.htm"
+    },
     {
       "filingDate": "2026-12-11",
       "ticker": "TOON",
@@ -13,16 +23,6 @@
       "secItems": "1.03",
       "redFlags": "Chapter 11 / Insolvency Filing",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/kartoon_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-10",
-      "ticker": "LVWR",
-      "companyName": "LiveWire Group, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "1.03",
-      "redFlags": "Substantial Doubt / Going Concern; Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000141/lvwr-20261209.htm"
     },
     {
       "filingDate": "2026-12-11",
@@ -35,14 +35,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm"
     },
     {
-      "filingDate": "2026-12-10",
-      "ticker": "LAB",
-      "companyName": "TREELINE BIOSCIENCES, INC.",
+      "filingDate": "2026-12-11",
+      "ticker": "BNAI",
+      "companyName": "Brand Engagement Network Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "4.01, 5.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526493365/d174587d8k.htm"
+      "secItems": "3.01",
+      "redFlags": "Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/form8-ka.htm"
     },
     {
       "filingDate": "2026-12-11",
