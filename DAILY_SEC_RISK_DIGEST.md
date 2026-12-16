@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-15)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-16)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -8,9 +8,9 @@
 | :--- | :--- | :---: | :---: | :--- | :---: |
 | 2026-12-14 | **MSS** (Maison Solutions Inc.) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement; Material Weakness in Internal Controls | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/ea0315233-8k_maison.htm) |
 | 2026-12-11 | **TOON** (Kartoon Studios, Inc.) | `RED 100/100` | `1.03` | Chapter 11 / Insolvency Filing | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1355848/000168316826009450/kartoon_8k.htm) |
+| 2026-12-15 | **HLSQ** (Tessera Defense & Homeland Security Inc.) | `RED 98/100` | `4.01` | Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm) |
 | 2026-12-11 | **BURU** (Nuburu, Inc.) | `RED 100/100` | `3.01, 4.01` | Material Weakness in Internal Controls; Substantial Doubt / Going Concern | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1814215/000119312526494638/buru-20261210.htm) |
 | 2026-12-11 | **GRDX** (GridAI Power Corp.) | `RED 99/100` | `4.01` | Material Weakness in Internal Controls; Substantial Doubt / Going Concern | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm) |
-| 2026-12-11 | **BNAI** (Brand Engagement Network Inc.) | `RED 100/100` | `3.01` | Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/form8-ka.htm) |
 
 ---
 

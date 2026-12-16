@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "latestFilingDate": "2026-12-14",
-  "cashtags": "$MSS $TOON $BURU $BNAI $GRDX",
+  "cashtags": "$MSS $TOON $BURU $GRDX $HLSQ",
   "count": 5,
   "items": [
     {
@@ -36,16 +36,6 @@
     },
     {
       "filingDate": "2026-12-11",
-      "ticker": "BNAI",
-      "companyName": "Brand Engagement Network Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1838163/000149315226056487/form8-ka.htm"
-    },
-    {
-      "filingDate": "2026-12-11",
       "ticker": "GRDX",
       "companyName": "GridAI Power Corp.",
       "riskScore": 99,
@@ -53,6 +43,16 @@
       "secItems": "4.01",
       "redFlags": "Material Weakness in Internal Controls; Substantial Doubt / Going Concern",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926136595/tm2631774d1_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-15",
+      "ticker": "HLSQ",
+      "companyName": "Tessera Defense & Homeland Security Inc.",
+      "riskScore": 98,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm"
     }
   ]
 }

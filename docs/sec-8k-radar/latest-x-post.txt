@@ -3,7 +3,7 @@
 • $MSS Item 4.02 [100/100]
 • $TOON Item 1.03 [100/100]
 • $BURU Item 3.01, 4.01 [100/100]
-• $BNAI Item 3.01 [100/100]
 • $GRDX Item 4.01 [99/100]
+• $HLSQ Item 4.01 [98/100]
 
 Objective EDGAR parser (not investment advice). Free daily feed & API in bio.
