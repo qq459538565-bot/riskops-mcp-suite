@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-12-16",
-  "latestFilingDate": "2026-12-14",
-  "cashtags": "$MSS $HLSQ $STEM $LVWR $CRSF",
+  "updatedAt": "2026-12-17",
+  "latestFilingDate": "2026-12-17",
+  "cashtags": "$OPTU $BRTX $IRDM $AYTU $HLSQ",
   "count": 5,
   "items": [
     {
-      "filingDate": "2026-12-14",
-      "ticker": "MSS",
-      "companyName": "Maison Solutions Inc.",
+      "filingDate": "2026-12-17",
+      "ticker": "OPTU",
+      "companyName": "Optimum Communications, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03, 5.02",
+      "redFlags": "Chapter 11 / Insolvency Filing; Event of Default / Debt Acceleration",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm"
+    },
+    {
+      "filingDate": "2026-12-17",
+      "ticker": "BRTX",
+      "companyName": "BioRestorative Therapies, Inc.",
       "riskScore": 100,
       "severity": "RED",
       "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/ea0315233-8k_maison.htm"
+      "redFlags": "Non-Reliance / Financial Restatement; Goodwill / Asset Impairment Charge",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/ea0315827-8ka1_biorestor.htm"
+    },
+    {
+      "filingDate": "2026-12-17",
+      "ticker": "IRDM",
+      "companyName": "Iridium Communications Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "3.01, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-17",
+      "ticker": "AYTU",
+      "companyName": "AYTU BIOPHARMA, INC",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "3.01, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/aytu20261217_8k.htm"
     },
     {
       "filingDate": "2026-12-15",
@@ -23,36 +53,6 @@
       "secItems": "4.01",
       "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm"
-    },
-    {
-      "filingDate": "2026-12-14",
-      "ticker": "STEM",
-      "companyName": "STEM, INC.",
-      "riskScore": 96,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Nasdaq / NYSE Deficiency or Delisting Notice; Immediate Effective Departure",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1758766/000175876626000100/stem-20261211.htm"
-    },
-    {
-      "filingDate": "2026-12-16",
-      "ticker": "LVWR",
-      "companyName": "LiveWire Group, Inc.",
-      "riskScore": 92,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000148/lvwr-20261210.htm"
-    },
-    {
-      "filingDate": "2026-12-14",
-      "ticker": "CRSF",
-      "companyName": "Crisp Momentum Inc.",
-      "riskScore": 87,
-      "severity": "AMBER",
-      "secItems": "4.01",
-      "redFlags": "Substantial Doubt / Going Concern",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/924396/000149315226056661/form8-k.htm"
     }
   ]
 }

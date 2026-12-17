@@ -1,9 +1,9 @@
-🚨 US SEC 8-K Red-Flag Radar (2026-12-14)
+🚨 US SEC 8-K Red-Flag Radar (2026-12-17)
 
-• $MSS Item 4.02 [100/100]
+• $OPTU Item 1.03, 5.02 [100/100]
+• $BRTX Item 4.02 [100/100]
+• $IRDM Item 3.01, 5.02 [100/100]
+• $AYTU Item 3.01, 5.02 [100/100]
 • $HLSQ Item 4.01 [98/100]
-• $STEM Item 3.01 [96/100]
-• $LVWR Item 3.01 [92/100]
-• $CRSF Item 4.01 [87/100]
 
 Objective EDGAR parser (not investment advice). Free daily feed & API in bio.
