@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-17)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-18)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -8,9 +8,9 @@
 | :--- | :--- | :---: | :---: | :--- | :---: |
 | 2026-12-17 | **OPTU** (Optimum Communications, Inc.) | `RED 100/100` | `1.03, 5.02` | Chapter 11 / Insolvency Filing; Event of Default / Debt Acceleration | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/ea0315776-8k_optimum.htm) |
 | 2026-12-17 | **BRTX** (BioRestorative Therapies, Inc.) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement; Goodwill / Asset Impairment Charge | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/ea0315827-8ka1_biorestor.htm) |
-| 2026-12-15 | **HLSQ** (Tessera Defense & Homeland Security Inc.) | `RED 98/100` | `4.01` | Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm) |
-| 2026-12-17 | **IRDM** (Iridium Communications Inc.) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm) |
-| 2026-12-17 | **AYTU** (AYTU BIOPHARMA, INC) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/aytu20261217_8k.htm) |
+| 2026-12-17 | **MODD** (Modular Medical, Inc.) | `RED 99/100` | `4.01` | Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea0315908-8k_modular.htm) |
+| 2026-12-18 | **MKTX** (MARKETAXESS HOLDINGS INC) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm) |
+| 2026-12-17 | **EXYN** (Exyn Technologies, Inc.) | `RED 100/100` | `3.01` | Chapter 11 / Insolvency Filing; Event of Default / Debt Acceleration | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1960355/000168316826009615/exyn_8k.htm) |
 
 ---
 

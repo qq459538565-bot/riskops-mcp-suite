@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "latestFilingDate": "2026-12-17",
-  "cashtags": "$OPTU $BRTX $IRDM $AYTU $HLSQ",
+  "cashtags": "$OPTU $BRTX $MKTX $EXYN $MODD",
   "count": 5,
   "items": [
     {
@@ -25,34 +25,34 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/ea0315827-8ka1_biorestor.htm"
     },
     {
-      "filingDate": "2026-12-17",
-      "ticker": "IRDM",
-      "companyName": "Iridium Communications Inc.",
+      "filingDate": "2026-12-18",
+      "ticker": "MKTX",
+      "companyName": "MARKETAXESS HOLDINGS INC",
       "riskScore": 100,
       "severity": "RED",
       "secItems": "3.01, 5.02",
       "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019386/dp258758_8k.htm"
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
     },
     {
       "filingDate": "2026-12-17",
-      "ticker": "AYTU",
-      "companyName": "AYTU BIOPHARMA, INC",
+      "ticker": "EXYN",
+      "companyName": "Exyn Technologies, Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1385818/000143774926040098/aytu20261217_8k.htm"
+      "secItems": "3.01",
+      "redFlags": "Chapter 11 / Insolvency Filing; Event of Default / Debt Acceleration",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1960355/000168316826009615/exyn_8k.htm"
     },
     {
-      "filingDate": "2026-12-15",
-      "ticker": "HLSQ",
-      "companyName": "Tessera Defense & Homeland Security Inc.",
-      "riskScore": 98,
+      "filingDate": "2026-12-17",
+      "ticker": "MODD",
+      "companyName": "Modular Medical, Inc.",
+      "riskScore": 99,
       "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1739174/000121390026129796/ea0315616-8ka1_tessera.htm"
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1074871/000121390026130533/ea0315908-8k_modular.htm"
     }
   ]
 }
