@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:47:54.972Z",
+  "generatedAt": "2026-12-20T09:53:40.919Z",
   "count": 112,
   "records": [
     {
@@ -24,7 +24,7 @@
       "mxCount": 5,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Anthropic",
@@ -43,7 +43,7 @@
       "spfStrict": false,
       "spfRecord": "v=spf1 include:_spf.google.com ~all",
       "caaPresent": true,
-      "caaCount": 20,
+      "caaCount": 21,
       "emailProvider": "Google Workspace",
       "mxCount": 5,
       "flags": [
@@ -52,7 +52,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Perplexity AI",
@@ -80,7 +80,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Mistral AI",
@@ -97,7 +97,7 @@
       "dmarcRecord": "v=DMARC1;  p=quarantine; sp=reject; pct=100; rua=mailto:ea8be90162424531a38a32412111dbb7@dmarc-reports.cloudflare.net",
       "spfPresent": true,
       "spfStrict": false,
-      "spfRecord": "v=spf1 include:spf.mailjet.com include:_spf.google.com include:143487837.spf10.hubspotemail.net ~all",
+      "spfRecord": "v=spf1 include:spf.mailjet.com include:_spf.google.com include:143487837.spf10.hubspotemail.net include:spf.mandrillapp.com ~all",
       "caaPresent": true,
       "caaCount": 10,
       "emailProvider": "Google Workspace",
@@ -112,7 +112,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.mistral.ai) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Cursor",
@@ -144,7 +144,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Hugging Face",
@@ -178,7 +178,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.huggingface.co) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Cohere",
@@ -212,7 +212,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.cohere.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Groq",
@@ -240,7 +240,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Together AI",
@@ -270,7 +270,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Replicate",
@@ -304,7 +304,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.replicate.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "ElevenLabs",
@@ -334,7 +334,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Pinecone",
@@ -362,19 +362,19 @@
       "recommendations": [
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Weaviate",
       "domain": "weaviate.io",
       "category": "AI & LLM",
       "slug": "weaviate-io",
-      "score": 67,
-      "grade": "C",
-      "light": "AMBER",
-      "grcPlatform": "None Detected via DNS",
-      "trustSubdomain": null,
-      "trustCnameTarget": null,
+      "score": 87,
+      "grade": "A",
+      "light": "GREEN",
+      "grcPlatform": "SafeBase (Drata)",
+      "trustSubdomain": "trust.weaviate.io",
+      "trustCnameTarget": "weaviate.portals.safebase.io.",
       "dmarcPolicy": "quarantine",
       "dmarcRecord": "v=DMARC1;p=quarantine;rua=mailto:bob+dmarc@weaviate.io",
       "spfPresent": true,
@@ -386,15 +386,13 @@
       "mxCount": 5,
       "flags": [
         "DMARC_QUARANTINE_NOT_REJECT",
-        "SPF_SOFTFAIL",
-        "NO_TRUST_SUBDOMAIN_CNAME"
+        "SPF_SOFTFAIL"
       ],
       "recommendations": [
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
-        "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
-        "Host a dedicated public Trust Center subdomain (e.g., trust.weaviate.io) to speed up enterprise security reviews."
+        "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "LangChain",
@@ -422,7 +420,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Scale AI",
@@ -454,7 +452,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Weights & Biases",
@@ -484,7 +482,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.wandb.ai) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Modal",
@@ -508,7 +506,7 @@
       "mxCount": 5,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Firecrawl",
@@ -522,7 +520,7 @@
       "trustSubdomain": "trust.firecrawl.dev",
       "trustCnameTarget": "6439dbb6a0c2c071a752c861.cname.vantatrust.com.",
       "dmarcPolicy": "quarantine",
-      "dmarcRecord": "v=DMARC1; p=quarantine; pct=100; rua=mailto:hello@firecrawl.com",
+      "dmarcRecord": "v=DMARC1; p=quarantine; pct=100; rua=mailto:hello@firecrawl.com,mailto:dmarc-reports@firecrawl.dev",
       "spfPresent": true,
       "spfStrict": false,
       "spfRecord": "v=spf1 include:_spf.google.com include:amazonses.com include:mailgun.org ~all",
@@ -540,21 +538,21 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Tavily",
       "domain": "tavily.com",
       "category": "AI & LLM",
       "slug": "tavily-com",
-      "score": 87,
-      "grade": "A",
+      "score": 95,
+      "grade": "A+",
       "light": "GREEN",
       "grcPlatform": "Vanta",
       "trustSubdomain": "trust.tavily.com",
       "trustCnameTarget": "66747082bb4f7b57d3406000.cname.vantatrust.com.",
-      "dmarcPolicy": "quarantine",
-      "dmarcRecord": "v=DMARC1; p=quarantine; pct=100; sp=quarantine; rua=mailto:46bdba25@inbox.ondmarc.com,mailto:support@tavily.com; ruf=mailto:46bdba25@inbox.ondmarc.com,mailto:support@tavily.com; adkim=r; aspf=r; fo=1; rf=afrf",
+      "dmarcPolicy": "reject",
+      "dmarcRecord": "v=DMARC1; p=reject; pct=100; sp=reject; rua=mailto:46bdba25@inbox.ondmarc.com,mailto:support@tavily.com; ruf=mailto:46bdba25@inbox.ondmarc.com,mailto:support@tavily.com; adkim=r; aspf=r; fo=1; rf=afrf",
       "spfPresent": true,
       "spfStrict": false,
       "spfRecord": "v=spf1 include:_u.tavily.com._spf.smart.ondmarc.com ~all",
@@ -563,14 +561,12 @@
       "emailProvider": "Microsoft 365",
       "mxCount": 1,
       "flags": [
-        "DMARC_QUARANTINE_NOT_REJECT",
         "SPF_SOFTFAIL"
       ],
       "recommendations": [
-        "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Exa",
@@ -600,7 +596,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Browserbase",
@@ -630,7 +626,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Midjourney",
@@ -664,7 +660,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.midjourney.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Vapi",
@@ -692,7 +688,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Replit",
@@ -724,7 +720,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.replit.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "GitHub",
@@ -756,7 +752,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.github.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "GitLab",
@@ -784,7 +780,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Cloudflare",
@@ -812,7 +808,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.cloudflare.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Vercel",
@@ -842,7 +838,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Netlify",
@@ -870,7 +866,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.netlify.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Supabase",
@@ -902,7 +898,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.supabase.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Datadog",
@@ -932,7 +928,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Sentry",
@@ -960,7 +956,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.sentry.io) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Grafana Labs",
@@ -992,7 +988,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "PagerDuty",
@@ -1022,7 +1018,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.pagerduty.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Elastic",
@@ -1056,7 +1052,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.elastic.co) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "MongoDB",
@@ -1084,7 +1080,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Redis",
@@ -1112,7 +1108,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Snowflake",
@@ -1140,7 +1136,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Databricks",
@@ -1168,7 +1164,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Confluent",
@@ -1198,7 +1194,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.confluent.io) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "ClickHouse",
@@ -1228,7 +1224,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Neon",
@@ -1256,7 +1252,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.neon.tech) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "PlanetScale",
@@ -1286,7 +1282,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Upstash",
@@ -1316,7 +1312,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Fly.io",
@@ -1350,7 +1346,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.fly.io) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Render",
@@ -1378,7 +1374,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Railway",
@@ -1408,7 +1404,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Postman",
@@ -1438,7 +1434,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "LaunchDarkly",
@@ -1468,7 +1464,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.launchdarkly.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Resend",
@@ -1498,7 +1494,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Vanta",
@@ -1528,7 +1524,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Drata",
@@ -1558,7 +1554,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Secureframe",
@@ -1590,7 +1586,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.secureframe.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Sprinto",
@@ -1622,7 +1618,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Wiz",
@@ -1650,7 +1646,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Snyk",
@@ -1680,7 +1676,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "CrowdStrike",
@@ -1710,7 +1706,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Okta",
@@ -1734,7 +1730,7 @@
       "mxCount": 2,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Auth0",
@@ -1764,7 +1760,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Clerk",
@@ -1794,7 +1790,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "WorkOS",
@@ -1824,7 +1820,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "1Password",
@@ -1854,7 +1850,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Tailscale",
@@ -1884,7 +1880,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.tailscale.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Stytch",
@@ -1916,7 +1912,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.stytch.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Stripe",
@@ -1944,7 +1940,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Brex",
@@ -1976,7 +1972,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.brex.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Ramp",
@@ -2000,7 +1996,7 @@
       "mxCount": 5,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Mercury",
@@ -2028,7 +2024,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Plaid",
@@ -2058,7 +2054,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Wise",
@@ -2090,7 +2086,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.wise.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Deel",
@@ -2118,7 +2114,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Rippling",
@@ -2148,7 +2144,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Gusto",
@@ -2178,7 +2174,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.gusto.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Carta",
@@ -2206,7 +2202,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Paddle",
@@ -2234,7 +2230,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Shopify",
@@ -2264,7 +2260,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "n8n",
@@ -2288,7 +2284,7 @@
       "mxCount": 6,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Make",
@@ -2316,7 +2312,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.make.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Zapier",
@@ -2340,7 +2336,7 @@
       "mxCount": 7,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Clay",
@@ -2370,7 +2366,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Apify",
@@ -2394,7 +2390,7 @@
       "mxCount": 5,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Apollo.io",
@@ -2422,7 +2418,7 @@
       "recommendations": [
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "HubSpot",
@@ -2454,7 +2450,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.hubspot.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Salesforce",
@@ -2484,7 +2480,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Gong",
@@ -2514,7 +2510,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Intercom",
@@ -2544,7 +2540,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Zendesk",
@@ -2576,7 +2572,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.zendesk.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "PostHog",
@@ -2608,7 +2604,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.posthog.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Mixpanel",
@@ -2636,7 +2632,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Amplitude",
@@ -2666,7 +2662,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Fivetran",
@@ -2694,7 +2690,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Airbyte",
@@ -2728,7 +2724,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.airbyte.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Twilio",
@@ -2758,7 +2754,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Instantly",
@@ -2788,7 +2784,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Notion",
@@ -2822,7 +2818,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.notion.so) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Linear",
@@ -2854,7 +2850,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.linear.app) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Figma",
@@ -2882,7 +2878,7 @@
       "recommendations": [
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Slack",
@@ -2910,7 +2906,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.slack.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Zoom",
@@ -2940,7 +2936,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.zoom.us) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Atlassian",
@@ -2970,7 +2966,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.atlassian.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Airtable",
@@ -3002,7 +2998,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.airtable.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Miro",
@@ -3032,7 +3028,7 @@
         "Upgrade DMARC policy from p=quarantine to p=reject to fully block unauthorized domain spoofing.",
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Canva",
@@ -3060,7 +3056,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Loom",
@@ -3090,7 +3086,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.loom.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Calendly",
@@ -3122,7 +3118,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.calendly.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "ClickUp",
@@ -3146,7 +3142,7 @@
       "mxCount": 5,
       "flags": [],
       "recommendations": [],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Asana",
@@ -3178,7 +3174,7 @@
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.asana.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Monday.com",
@@ -3206,7 +3202,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Dropbox",
@@ -3236,7 +3232,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Host a dedicated public Trust Center subdomain (e.g., trust.dropbox.com) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "DocuSign",
@@ -3250,7 +3246,7 @@
       "trustSubdomain": "trust.docusign.com",
       "trustCnameTarget": "redirect.docusign.com.",
       "dmarcPolicy": "reject",
-      "dmarcRecord": "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com; fo=1;",
+      "dmarcRecord": "v=DMARC1; p=reject; sp=reject; fo=1; adkim=r; aspf=r; rua=mailto:dmarc_rua@emaildefense.proofpoint.com; ruf=mailto:dmarc_ruf@emaildefense.proofpoint.com;",
       "spfPresent": true,
       "spfStrict": true,
       "spfRecord": "v=spf1 include:%{ir}.%{v}.%{d}.spf.has.pphosted.com ip4:205.220.176.129 ip4:205.220.164.129 ip4:205.220.166.129 ip4:205.220.177.61 include:_spf.google.com -all",
@@ -3264,7 +3260,7 @@
       "recommendations": [
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Coda",
@@ -3292,7 +3288,7 @@
       "recommendations": [
         "Host a dedicated public Trust Center subdomain (e.g., trust.coda.io) to speed up enterprise security reviews."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     },
     {
       "name": "Raycast",
@@ -3322,7 +3318,7 @@
         "Consider tightening SPF qualifier from ~all (softfail) to -all (hardfail) once all legitimate senders are enumerated.",
         "Add DNS CAA records to restrict which Certificate Authorities can issue TLS certificates for this domain."
       ],
-      "auditedAt": "2026-12-13"
+      "auditedAt": "2026-12-20"
     }
   ]
 }
