@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "latestFilingDate": "2026-12-21",
-  "cashtags": "$OPTT $OLOX $FULC $MKTX $VVX",
+  "cashtags": "$OPTT $OLOX $FULC $CHMI $VVX",
   "count": 5,
   "items": [
     {
@@ -35,14 +35,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/d189469d8k.htm"
     },
     {
-      "filingDate": "2026-12-18",
-      "ticker": "MKTX",
-      "companyName": "MARKETAXESS HOLDINGS INC",
+      "filingDate": "2026-12-21",
+      "ticker": "CHMI",
+      "companyName": "Cherry Hill Mortgage Investment Corp",
       "riskScore": 100,
       "severity": "RED",
       "secItems": "3.01, 5.02",
       "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm"
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126049043/ef20088250_8-k.htm"
     },
     {
       "filingDate": "2026-12-18",

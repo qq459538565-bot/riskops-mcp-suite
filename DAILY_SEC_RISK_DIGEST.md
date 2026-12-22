@@ -1,4 +1,4 @@
-# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-21)
+# Live US Public Company SEC 8-K Risk Signals Digest (2026-12-22)
 
 > Auto-updated every weekday directly from official US SEC EDGAR disclosures via **[SEC 8-K Risk Signals & Corporate Distress Monitor](https://apify.com/durative_hairstreak/sec-8k-risk-signals)** (Apify Store & Hosted MCP Tool). Ranked by **Forensic Severity × US Liquid Equity Relevance** (prioritizing standard NYSE/NASDAQ tickers & Item 1.05 / 4.02 / 4.01 / 1.03 alerts).
 
@@ -10,7 +10,7 @@
 | 2026-12-18 | **OLOX** (OLENOX INDUSTRIES INC.) | `RED 100/100` | `4.02` | Non-Reliance / Financial Restatement; Substantial Doubt / Going Concern | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/ea0316049-8k_olenox.htm) |
 | 2026-12-18 | **FULC** (Fulcrum Therapeutics, Inc.) | `RED 100/100` | `4.01, 5.02` | Disagreement with Auditor / Reportable Event; Event of Default / Debt Acceleration | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/d189469d8k.htm) |
 | 2026-12-18 | **VVX** (V2X, Inc.) | `RED 99/100` | `4.01` | Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1601548/000162828026080376/vec-20261216.htm) |
-| 2026-12-18 | **MKTX** (MARKETAXESS HOLDINGS INC) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1278021/000119312526502190/d192178d8k.htm) |
+| 2026-12-21 | **CHMI** (Cherry Hill Mortgage Investment Corp) | `RED 100/100` | `3.01, 5.02` | Disagreement with Auditor / Reportable Event | [SEC Filing](https://www.sec.gov/Archives/edgar/data/1571776/000114036126049043/ef20088250_8-k.htm) |
 
 ---
 

@@ -3,7 +3,7 @@
 • $OPTT Item 4.02 [100/100]
 • $OLOX Item 4.02 [100/100]
 • $FULC Item 4.01, 5.02 [100/100]
-• $MKTX Item 3.01, 5.02 [100/100]
+• $CHMI Item 3.01, 5.02 [100/100]
 • $VVX Item 4.01 [99/100]
 
 Objective EDGAR parser (not investment advice). Free daily feed & API in bio.
