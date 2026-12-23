@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-22",
-  "latestFilingDate": "2026-12-21",
-  "cashtags": "$OPTT $OLOX $FULC $CHMI $VVX",
+  "updatedAt": "2026-12-23",
+  "latestFilingDate": "2026-12-23",
+  "cashtags": "$AMZE $OPTT $PCSA $CHMI $HUBG",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-23",
+      "ticker": "AMZE",
+      "companyName": "AMAZE HOLDINGS, INC.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03",
+      "redFlags": "Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/form8-k.htm"
+    },
     {
       "filingDate": "2026-12-21",
       "ticker": "OPTT",
@@ -15,24 +25,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-18",
-      "ticker": "OLOX",
-      "companyName": "OLENOX INDUSTRIES INC.",
+      "filingDate": "2026-12-22",
+      "ticker": "PCSA",
+      "companyName": "Processa Pharmaceuticals, Inc.",
       "riskScore": 100,
       "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Substantial Doubt / Going Concern",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1023994/000121390026130985/ea0316049-8k_olenox.htm"
-    },
-    {
-      "filingDate": "2026-12-18",
-      "ticker": "FULC",
-      "companyName": "Fulcrum Therapeutics, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event; Event of Default / Debt Acceleration",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526503413/d189469d8k.htm"
+      "secItems": "3.01, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event; Workforce Reduction / Layoffs",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1533743/000114036126049236/ef20088386_8k.htm"
     },
     {
       "filingDate": "2026-12-21",
@@ -45,14 +45,14 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126049043/ef20088250_8-k.htm"
     },
     {
-      "filingDate": "2026-12-18",
-      "ticker": "VVX",
-      "companyName": "V2X, Inc.",
-      "riskScore": 99,
+      "filingDate": "2026-12-22",
+      "ticker": "HUBG",
+      "companyName": "Hub Group, Inc.",
+      "riskScore": 93,
       "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1601548/000162828026080376/vec-20261216.htm"
+      "redFlags": "Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm"
     }
   ]
 }
