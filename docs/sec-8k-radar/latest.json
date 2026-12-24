@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "latestFilingDate": "2026-12-23",
-  "cashtags": "$AMZE $OPTT $PCSA $CHMI $HUBG",
+  "cashtags": "$AMZE $HUBG $CABO $MAMO $RACC",
   "count": 5,
   "items": [
     {
@@ -15,36 +15,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-21",
-      "ticker": "OPTT",
-      "companyName": "Ocean Power Technologies, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226057671/form8-k.htm"
-    },
-    {
-      "filingDate": "2026-12-22",
-      "ticker": "PCSA",
-      "companyName": "Processa Pharmaceuticals, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event; Workforce Reduction / Layoffs",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1533743/000114036126049236/ef20088386_8k.htm"
-    },
-    {
-      "filingDate": "2026-12-21",
-      "ticker": "CHMI",
-      "companyName": "Cherry Hill Mortgage Investment Corp",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126049043/ef20088250_8-k.htm"
-    },
-    {
       "filingDate": "2026-12-22",
       "ticker": "HUBG",
       "companyName": "Hub Group, Inc.",
@@ -53,6 +23,36 @@
       "secItems": "4.01",
       "redFlags": "Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm"
+    },
+    {
+      "filingDate": "2026-12-23",
+      "ticker": "CABO",
+      "companyName": "Cable One, Inc.",
+      "riskScore": 92,
+      "severity": "RED",
+      "secItems": "3.01",
+      "redFlags": "Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/form8-k.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "ticker": "MAMO",
+      "companyName": "Massimo Group",
+      "riskScore": 85,
+      "severity": "AMBER",
+      "secItems": "4.01",
+      "redFlags": "Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/form8-k.htm"
+    },
+    {
+      "filingDate": "2026-12-23",
+      "ticker": "RACC",
+      "companyName": "Oak Hill Bio Inc.",
+      "riskScore": 83,
+      "severity": "AMBER",
+      "secItems": "4.01, 5.02",
+      "redFlags": "High-Severity Exchange / Governance Filing Alert",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm"
     }
   ]
 }
