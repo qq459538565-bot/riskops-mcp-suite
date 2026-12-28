@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-25",
-  "latestFilingDate": "2026-12-23",
-  "cashtags": "$AMZE $HUBG $CABO $MAMO $RACC",
+  "updatedAt": "2026-12-28",
+  "latestFilingDate": "2026-12-28",
+  "cashtags": "$ABX $AMZE $MSS $JTAI $CYCU",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-28",
+      "ticker": "ABX",
+      "companyName": "Abacus Global Management, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "4.02",
+      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/abl-20261218.htm"
+    },
     {
       "filingDate": "2026-12-23",
       "ticker": "AMZE",
@@ -15,44 +25,34 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1880343/000149315226057943/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-22",
-      "ticker": "HUBG",
-      "companyName": "Hub Group, Inc.",
-      "riskScore": 93,
+      "filingDate": "2026-12-28",
+      "ticker": "MSS",
+      "companyName": "Maison Solutions Inc.",
+      "riskScore": 100,
       "severity": "RED",
-      "secItems": "4.01",
-      "redFlags": "Non-Reliance / Financial Restatement; Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/940942/000119312526506924/d191954d8k.htm"
+      "secItems": "3.01, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/ea0316569-8k_maison.htm"
     },
     {
-      "filingDate": "2026-12-23",
-      "ticker": "CABO",
-      "companyName": "Cable One, Inc.",
-      "riskScore": 92,
+      "filingDate": "2026-12-28",
+      "ticker": "JTAI",
+      "companyName": "Jet.AI Inc.",
+      "riskScore": 100,
       "severity": "RED",
       "secItems": "3.01",
-      "redFlags": "Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1632127/000095015726001383/form8-k.htm"
+      "redFlags": "Substantial Doubt / Going Concern; Nasdaq / NYSE Deficiency or Delisting Notice",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-22",
-      "ticker": "MAMO",
-      "companyName": "Massimo Group",
-      "riskScore": 85,
-      "severity": "AMBER",
+      "filingDate": "2026-12-28",
+      "ticker": "CYCU",
+      "companyName": "Cycurion, Inc.",
+      "riskScore": 97,
+      "severity": "RED",
       "secItems": "4.01",
-      "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1952853/000149315226057917/form8-k.htm"
-    },
-    {
-      "filingDate": "2026-12-23",
-      "ticker": "RACC",
-      "companyName": "Oak Hill Bio Inc.",
-      "riskScore": 83,
-      "severity": "AMBER",
-      "secItems": "4.01, 5.02",
-      "redFlags": "High-Severity Exchange / Governance Filing Alert",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705d8k.htm"
+      "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058392/form8-k.htm"
     }
   ]
 }
