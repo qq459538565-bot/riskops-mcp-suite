@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "latestFilingDate": "2026-12-28",
-  "cashtags": "$ABX $AMZE $MSS $JTAI $CYCU",
+  "cashtags": "$DAIC $ABX $AMZE $CYCU $GOOG",
   "count": 5,
   "items": [
+    {
+      "filingDate": "2026-12-28",
+      "ticker": "DAIC",
+      "companyName": "CID Holdco, Inc.",
+      "riskScore": 100,
+      "severity": "RED",
+      "secItems": "1.03, 5.02",
+      "redFlags": "Disagreement with Auditor / Reportable Event; Chapter 11 / Insolvency Filing",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/ea0316651-8k_cidhold.htm"
+    },
     {
       "filingDate": "2026-12-28",
       "ticker": "ABX",
@@ -26,26 +36,6 @@
     },
     {
       "filingDate": "2026-12-28",
-      "ticker": "MSS",
-      "companyName": "Maison Solutions Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026133097/ea0316569-8k_maison.htm"
-    },
-    {
-      "filingDate": "2026-12-28",
-      "ticker": "JTAI",
-      "companyName": "Jet.AI Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "3.01",
-      "redFlags": "Substantial Doubt / Going Concern; Nasdaq / NYSE Deficiency or Delisting Notice",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1861622/000149315226058404/form8-k.htm"
-    },
-    {
-      "filingDate": "2026-12-28",
       "ticker": "CYCU",
       "companyName": "Cycurion, Inc.",
       "riskScore": 97,
@@ -53,6 +43,16 @@
       "secItems": "4.01",
       "redFlags": "Substantial Doubt / Going Concern; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1868419/000149315226058392/form8-k.htm"
+    },
+    {
+      "filingDate": "2026-12-29",
+      "ticker": "GOOG",
+      "companyName": "Alphabet Inc.",
+      "riskScore": 82,
+      "severity": "AMBER",
+      "secItems": "1.05",
+      "redFlags": "Unauthorized Access / Data Exfiltration",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm"
     }
   ]
 }
