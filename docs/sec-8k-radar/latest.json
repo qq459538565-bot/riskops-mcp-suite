@@ -1,19 +1,9 @@
 {
-  "updatedAt": "2026-12-31",
-  "latestFilingDate": "2026-12-28",
-  "cashtags": "$DAIC $WNHK $ABX $HUBG $GOOG",
+  "updatedAt": "2027-01-01",
+  "latestFilingDate": "2026-12-29",
+  "cashtags": "$WNHK $HUBG $CITR $BRFH $GOOG",
   "count": 5,
   "items": [
-    {
-      "filingDate": "2026-12-28",
-      "ticker": "DAIC",
-      "companyName": "CID Holdco, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "1.03, 5.02",
-      "redFlags": "Disagreement with Auditor / Reportable Event; Chapter 11 / Insolvency Filing",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/2033770/000121390026132781/ea0316651-8k_cidhold.htm"
-    },
     {
       "filingDate": "2026-12-30",
       "ticker": "WNHK",
@@ -25,16 +15,6 @@
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/1503658/000149315226058867/form8-k.htm"
     },
     {
-      "filingDate": "2026-12-28",
-      "ticker": "ABX",
-      "companyName": "Abacus Global Management, Inc.",
-      "riskScore": 100,
-      "severity": "RED",
-      "secItems": "4.02",
-      "redFlags": "Non-Reliance / Financial Restatement; Material Weakness in Internal Controls",
-      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1814287/000162828026081217/abl-20261218.htm"
-    },
-    {
       "filingDate": "2026-12-30",
       "ticker": "HUBG",
       "companyName": "Hub Group, Inc.",
@@ -43,6 +23,26 @@
       "secItems": "4.01",
       "redFlags": "Non-Reliance / Financial Restatement; Disagreement with Auditor / Reportable Event",
       "filingUrl": "https://www.sec.gov/Archives/edgar/data/940942/000119312526515442/d193496d8k.htm"
+    },
+    {
+      "filingDate": "2026-12-30",
+      "ticker": "CITR",
+      "companyName": "CitroTech Inc.",
+      "riskScore": 99,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/894556/000168316826009826/citro_8k.htm"
+    },
+    {
+      "filingDate": "2026-12-30",
+      "ticker": "BRFH",
+      "companyName": "BARFRESH FOOD GROUP INC.",
+      "riskScore": 94,
+      "severity": "RED",
+      "secItems": "4.01",
+      "redFlags": "Material Weakness in Internal Controls; Disagreement with Auditor / Reportable Event",
+      "filingUrl": "https://www.sec.gov/Archives/edgar/data/1487197/000149315226058852/form8-k.htm"
     },
     {
       "filingDate": "2026-12-29",
